@@ -12,6 +12,7 @@ Prepared by [Nathan Klapstein](https://github.com/nklapste)
 - proofread document
 - add proof of concept details
 - resolve and internal TODOs within this document
+- remove any `--edit` notes within this document
 - validate that all components of this document are properly filled
 - validate that this document meets the requirements of Project Part 2
 - validate that this document maintains the IEEE standard of a SRS
