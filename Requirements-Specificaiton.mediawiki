@@ -1,6 +1,5 @@
-This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
-
-----
+== Use Cases == 
+The list of requirements specification use case items is noted below:
 
 {| class="wikitable"
 !colspan="6"|Use Case #1
@@ -304,6 +303,8 @@ n/a
 |}
 
 ----
+
+This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
 
 Use Case template table:
 {| class="wikitable"
