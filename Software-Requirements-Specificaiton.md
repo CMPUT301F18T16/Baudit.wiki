@@ -64,8 +64,7 @@ Table of Contents
 | Name | Date    | Reason For Changes  | Version   |
 | ---- | ------- | ------------------- | --------- |
 | Nathan Klapstien | 2018-10-16 | Initial reformatting and documentation | 0.0.0 |
-|      |         |                     |           |
-|      |         |                     |           |
+
 <!--
       * 3.1.1.1 [Usability](#-external-interfaces)
       * 3.1.1.2 [Convenience](#-external-interfaces)
