@@ -6,7 +6,7 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 !colspan="6"|Use Case #1
 |-
 | Name
-| Account Creation
+| Create Account
 |-
 | Goals
 |
@@ -64,7 +64,7 @@ User is care provider
 !colspan="6"|Use Case #2
 |-
 | Name
-| Record Medical Problem
+| Add Medical Problem
 |-
 | Goals
 |
@@ -96,13 +96,13 @@ n/a
 |-
 | Exceptions
 |
-3.b Title was not entered  
-* System prompts user to enter a title (max 30 characters)    
+3.b Title was not entered
+* System prompts user to enter a title (max 30 characters)
 |-
 | Qualities
 |
 * Maximum length of description is at least 300 characters
-* Maximum length of problem title is at least 30 characters  
+* Maximum length of problem title is at least 30 characters
 * A timestamp is displayed when a problem is created
 |}
 
@@ -115,29 +115,29 @@ n/a
 | Edit Medical Problem
 |-
 | Goals
-| User can edit previously recorded medical problems 
+| User can edit previously added medical problems
 |-
 | Participating Actors
 | Patient
 |-
 | Triggers
 |
-User taps and holds a specific medical problem from the list of problems and clicks the <code>edit problem button</code>                                                                   
+User taps and holds a specific medical problem from the list of problems and clicks the <code>edit problem button</code>
 |-
 | Pre-Condition
 | Problem exists
 |-
 | Post-Condition
-| Problem edited 
+| Problem edited
 |-
 | Basic Flow
 |
-* User taps and holds a certain medical problem 
+* User taps and holds a certain medical problem
 * System shows <code>edit problem button</code> option
-* User clicks on <code>edit problem button</code> 
+* User clicks on <code>edit problem button</code>
 * System directs to <code>edit problem page</code>
-* User changes Description Title 
-* System takes user back to list of problems page 
+* User changes Description Title
+* System takes user back to list of problems page
 * System displays updated list of problems page
 |-
 | Alternate Flow
@@ -163,10 +163,84 @@ n/a
 !colspan="6"|Use Case #4
 |-
 | Name
-| View Medical Problems
+| Add Record to Medical Problem
 |-
 | Goals
-| List all the medical problems 
+| TODO
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| TODO
+|-
+| Pre-Condition
+| Problem exists
+|-
+| Post-Condition
+| Record added
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
+{| class="wikitable"
+!colspan="6"|Use Case #5
+|-
+| Name
+| Edit Record of Medical Problem
+|-
+| Goals
+| TODO
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| TODO
+|-
+| Pre-Condition
+| 
+* Problem exists
+* Record exists
+|-
+| Post-Condition
+| Record Edited
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
+{| class="wikitable"
+!colspan="6"|Use Case #6
+|-
+| Name
+| List Account's Medical Problems
+|-
+| Goals
+| List all the medical problems for a related account
 |-
 | Participating Actors
 | TODO
@@ -178,7 +252,43 @@ n/a
 | User has an account
 |-
 | Post-Condition
-| Medical Problems related to the user are displayed
+| Medical Problems related to the user's account are listed
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
+{| class="wikitable"
+!colspan="6"|Use Case #7
+|-
+| Name
+| List Account's Medical Problem's Records
+|-
+| Goals
+| List all the records for a related medical problem
+|-
+| Participating Actors
+| TODO
+|-
+| Triggers
+| TODO
+|-
+| Pre-Condition
+| User has an account
+|-
+| Post-Condition
+| The selected Medical Problem's records are listed
 |-
 | Basic Flow
 | TODO
@@ -200,7 +310,7 @@ Use Case template table:
 !colspan="6"|Use Case Title
 |-
 | Name
-|
+| 
 |-
 | Goals
 |
