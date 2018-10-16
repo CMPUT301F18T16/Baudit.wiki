@@ -38,9 +38,9 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 |-
 | Alternate Flow
 |
-user is patient
+User is patient
 * list of problems is shown 
-user is care provider
+User is care provider
 * list of patients is shown                                                                                                                                                                                                                                 
 |-
 | Exceptions
@@ -55,6 +55,47 @@ user is care provider
 * System prompts the user to phone number again                                
 |-
 | Qualities
+|
+|}
+
+----
+{| class="wikitable"
+!colspan="6"|Use Case Title
+|-
+| Name
+| Record Medical Problem 
+|-
+| Goals
+| 
+* User can add a problem to the problem list        
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|
+|-
+| Pre-Condition
+| 
+User clicks the <code>add problem button</code>
+User must be looking at his/her problem list 
+|-
+| Post-Condition
+|  A new problem is added to the list with date description and title                                                                          
+|-
+| Basic Flow
+|
+* User clicks the <code>add problem button</code>
+* System directs user to <code>add problem page</code>
+* User enters: Description Title User is brought back to the main screen with new problem added to list                                                                                             
+|-
+| Alternate Flow
+|
+|-
+| Exceptions
+|
+|-
+|Qualities
 |
 |}
 
