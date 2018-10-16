@@ -1,0 +1,33 @@
+{| class="wikitable"
+|-
+| Name
+|
+|-
+| Goals
+|
+|-
+| Participating Actors
+|
+|-
+| Triggers
+|
+|-
+| PreCondition
+|
+|-
+| PostCondition
+|
+|-
+| Basic Flow
+|
+|-
+| Alternate Flow
+|
+|-
+| Exceptions
+|
+|-
+|Qualities
+|
+|}
+
