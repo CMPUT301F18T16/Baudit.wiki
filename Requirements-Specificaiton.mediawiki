@@ -1,4 +1,68 @@
+This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
+
+----
+
 {| class="wikitable"
+!colspan="6"|Use Case #1
+|-
+| Name
+| Account Creation
+|-
+| Goals
+|
+* User can create a new account
+* Option to create a Care Provider or a Patient account                                                                                                                                                                                                                        
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>create account button</code>
+|-
+| Pre-Condition
+| User does not have an account yet 
+|-
+| Post-Condition
+| User account is created    
+|-
+| Basic Flow
+|
+* System presents the log-in screen
+* User clicks <code>create account button</code>
+* System directs registration form 
+* User enters: Username Email Phone number Option between Care Provider or Patient 
+* System accepts user choice
+* System redirects to log-in screen 
+* User enters username 
+* User is brought to home screen 
+|-
+| Alternate Flow
+|
+user is patient
+* list of problems is shown 
+user is care provider
+* list of patients is shown                                                                                                                                                                                                                                 
+|-
+| Exceptions
+|
+4.a Username provided was invalid   
+* System prompts the user to enter username again
+4.b Username is already taken    
+* System prompts the user to enter username again
+4.c Email provided was invalid 
+* System prompts the user to enter email again
+4.d Phone number was invalid 
+* System prompts the user to phone number again                                
+|-
+| Qualities
+|
+|}
+
+----
+
+Use Case template table:
+{| class="wikitable"
+!colspan="6"|Use Case Title
 |-
 | Name
 |
@@ -12,10 +76,10 @@
 | Triggers
 |
 |-
-| PreCondition
+| Pre-Condition
 |
 |-
-| PostCondition
+| Post-Condition
 |
 |-
 | Basic Flow
@@ -30,4 +94,3 @@
 |Qualities
 |
 |}
-
