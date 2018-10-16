@@ -11,7 +11,7 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 | Goals
 |
 * User can create a new account
-* Option to create a Care Provider or a Patient account                                                                                                                                                                                                                        
+* Option to create a Care Provider or a Patient account
 |-
 | Participating Actors
 | User(Patient or Care Provider)
@@ -20,83 +20,177 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 | User clicks the <code>create account button</code>
 |-
 | Pre-Condition
-| User does not have an account yet 
+| User does not have an account yet
 |-
 | Post-Condition
-| User account is created    
+| User account is created
 |-
 | Basic Flow
 |
 * System presents the log-in screen
 * User clicks <code>create account button</code>
-* System directs registration form 
-* User enters: Username Email Phone number Option between Care Provider or Patient 
+* System directs registration form
+* User enters: Username Email Phone number Option between Care Provider or Patient
 * System accepts user choice
-* System redirects to log-in screen 
-* User enters username 
-* User is brought to home screen 
+* System redirects to log-in screen
+* User enters username
+* User is brought to home screen
 |-
 | Alternate Flow
 |
 User is patient
-* list of problems is shown 
+* list of problems is shown
 User is care provider
-* list of patients is shown                                                                                                                                                                                                                                 
+* list of patients is shown
 |-
 | Exceptions
 |
-4.a Username provided was invalid   
+4.a Username provided was invalid
 * System prompts the user to enter username again
-4.b Username is already taken    
+4.b Username is already taken
 * System prompts the user to enter username again
-4.c Email provided was invalid 
+4.c Email provided was invalid
 * System prompts the user to enter email again
-4.d Phone number was invalid 
-* System prompts the user to phone number again                                
+4.d Phone number was invalid
+* System prompts the user to phone number again
 |-
 | Qualities
 |
 |}
 
 ----
+
 {| class="wikitable"
-!colspan="6"|Use Case Title
+!colspan="6"|Use Case #2
 |-
 | Name
-| Record Medical Problem 
+| Record Medical Problem
 |-
 | Goals
-| 
-* User can add a problem to the problem list        
+|
+* User can add a problem to the problem list
 |-
 | Participating Actors
 | Patient
 |-
 | Triggers
 |
+User clicks the <code>add problem button</code>
 |-
 | Pre-Condition
-| 
-User clicks the <code>add problem button</code>
-User must be looking at his/her problem list 
+|
+User must be looking at his/her problem list
 |-
 | Post-Condition
-|  A new problem is added to the list with date description and title                                                                          
+|  A new problem is added to the list with date description and title
 |-
 | Basic Flow
 |
 * User clicks the <code>add problem button</code>
 * System directs user to <code>add problem page</code>
-* User enters: Description Title User is brought back to the main screen with new problem added to list                                                                                             
+* User enters: Description Title User is brought back to the main screen with new problem added to list
 |-
 | Alternate Flow
 |
+n/a
 |-
 | Exceptions
 |
+3.b Title was not entered  
+* System prompts user to enter a title (max 30 characters)    
 |-
-|Qualities
+| Qualities
 |
+* Maximum length of description is at least 300 characters
+* Maximum length of problem title is at least 30 characters  
+* A timestamp is displayed when a problem is created
+|}
+
+----
+
+{| class="wikitable"
+!colspan="6"|Use Case #3
+|-
+| Name
+| Edit Medical Problem
+|-
+| Goals
+| User can edit previously recorded medical problems 
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|
+User taps and holds a specific medical problem from the list of problems and clicks the <code>edit problem button</code>                                                                   
+|-
+| Pre-Condition
+| Problem exists
+|-
+| Post-Condition
+| Problem edited 
+|-
+| Basic Flow
+|
+* User taps and holds a certain medical problem 
+* System shows <code>edit problem button</code> option
+* User clicks on <code>edit problem button</code> 
+* System directs to <code>edit problem page</code>
+* User changes Description Title 
+* System takes user back to list of problems page 
+* System displays updated list of problems page
+|-
+| Alternate Flow
+|
+n/a
+|-
+| Exceptions
+|
+5.a User enters a blank title
+* System prompts user to enter valid title
+5.b User enters too many characters for title
+* System prompts user to enter valid title
+|-
+| Qualities
+|
+* Maximum length of description is at least 300 characters
+* Maximum length of problem title is at least 30 characters
+|}
+
+----
+
+{| class="wikitable"
+!colspan="6"|Use Case #4
+|-
+| Name
+| View Medical Problems
+|-
+| Goals
+| List all the medical problems 
+|-
+| Participating Actors
+| TODO
+|-
+| Triggers
+| TODO
+|-
+| Pre-Condition
+| User has an account
+|-
+| Post-Condition
+| Medical Problems related to the user are displayed
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
 |}
 
 ----
@@ -132,6 +226,6 @@ Use Case template table:
 | Exceptions
 |
 |-
-|Qualities
+| Qualities
 |
 |}
