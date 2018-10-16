@@ -44,13 +44,13 @@ User is care provider
 |-
 | Exceptions
 |
-4.a Username provided was invalid
+Username provided was invalid
 * System prompts the user to enter username again
-4.b Username is already taken
+Username is already taken
 * System prompts the user to enter username again
-4.c Email provided was invalid
+Email provided was invalid
 * System prompts the user to enter email again
-4.d Phone number was invalid
+Phone number was invalid
 * System prompts the user to phone number again
 |-
 | Qualities
@@ -87,7 +87,8 @@ User must be looking at his/her problem list
 |
 * User clicks the <code>add problem button</code>
 * System directs user to <code>add problem page</code>
-* User enters: Description Title User is brought back to the main screen with new problem added to list
+* User enters: Description Title 
+* User is brought back to the main screen with new problem added to list
 |-
 | Alternate Flow
 |
@@ -96,7 +97,7 @@ n/a
 | Exceptions
 |
 3.b Title was not entered
-* System prompts user to enter a title (max 30 characters)
+* System prompts user to enter a title
 |-
 | Qualities
 |
@@ -145,9 +146,9 @@ n/a
 |-
 | Exceptions
 |
-5.a User enters a blank title
+User enters a blank title
 * System prompts user to enter valid title
-5.b User enters too many characters for title
+User enters too many characters for title
 * System prompts user to enter valid title
 |-
 | Qualities
