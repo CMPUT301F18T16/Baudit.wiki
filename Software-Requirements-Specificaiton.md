@@ -6,15 +6,18 @@ Prepared by [Nathan Klapstein](https://github.com/nklapste)
 [CMPUT301F18T16](https://github.com/CMPUT301F18T16)  
 2018-10-16 
 
---TODOS:
--- reference use cases
--- provide formal requirements
--- proofread document
--- add proof of concept detials
--- validate this docs meets the requirements of Project Part 2
--- validate that this document maintains the IEEE standard of a STS
+## TODO:
+- reference use cases
+- provide formal requirements
+- proofread document
+- add proof of concept details
+- resolve and internal TODOs within this document
+- validate that all components of this document are properly filled
+- validate that this document meets the requirements of Project Part 2
+- validate that this document maintains the IEEE standard of a SRS
 
-Adapted from [SRS-Template](https://github.com/jam01/SRS-Template) by [jam01](https://github.com/jam01)
+## Document Mentions
+This document is adapted from [SRS-Template](https://github.com/jam01/SRS-Template) by [jam01](https://github.com/jam01)
 
 Table of Contents
 =================
@@ -80,7 +83,8 @@ Identify the product whose software requirements are specified in this document,
 ### 1.3 Definitions, Acronyms and Abbreviations
 
 -- edit Nathan
--- TODO: maybe we should consolidate our glossary
+#### TODO: 
+* maybe we should consolidate our glossary
 
 The global glossary for the software can be found at:
 https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary
@@ -89,7 +93,8 @@ https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary
 List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.
 
 -- edit Nathan
--- TODO: maybe we should consolidate our references
+#### TODO: 
+* maybe we should consolidate our references
 
 The global references for the software can be found at:
 https://github.com/CMPUT301F18T16/Baudit/wiki/Information-Sources
@@ -121,7 +126,8 @@ d) Constraints around design or implementation.
 Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.
 
 -- edit Nathan
--- TODO: define users (patient, Care Provider)
+#### TODO: 
+* define users (patient, Care Provider)
 
 ### 2.5 Assumptions and Dependencies
 List any assumed factors (as opposed to known facts) that could affect the requirements stated in the SRS. These could include third-party or commercial components that you plan to use, issues around the development or operating environment, or constraints. The project could be affected if these assumptions are incorrect, are not shared, or change. Also identify any dependencies the project has on external factors, such as software components that you intend to reuse from another project, unless they are already documented elsewhere (for example, in the vision and scope document or the project plan).
@@ -247,7 +253,8 @@ Git tag releases of the software shall be hosted publicly on Github at the follo
 Specify attributes of software that relate to the ease of maintenance of the software itself. These may include requirements for certain modularity, interfaces, or complexity limitation. Requirements should not be placed here just because they are thought to be good design practices.
 
 --edit Nathan
--- TODO: note the usage of OO to increase Maintainability
+##### TODO:
+* note the usage of OO to increase Maintainability
 
 The software shall adopt best practices to ensure that the source code is in a easily maintainable state.
 
@@ -294,6 +301,7 @@ The software has hard deadline of 2018-12-03 for a working prototype.
 Provide the verification approaches and methods planned to qualify the software. The information items for verification are recommended to be given in a parallel manner with the information items in Section 3.
 
 -- edit Nathan
--- TODO: maybe note instructor validation / peer code review / unit and integration testing efforts
+### TODO: 
+* maybe note instructor validation / peer code review / unit and integration testing efforts
 
 ## 5. Appendixes
