@@ -312,7 +312,6 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 == Use Case Template ==
 
 ===  Use Case Title ===
-Use Case template table:
 {| class="wikitable"
 |-
 | Name
