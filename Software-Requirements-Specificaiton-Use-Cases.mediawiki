@@ -14,30 +14,27 @@ TODO update
 * Option to create a Care Provider or a Patient account
 |-
 | Participating Actors
-| User(Patient or Care Provider)
+| User (Patient or Care Provider)
 |-
 | Triggers
 | User clicks the <code>create account button</code>
 |-
 | Pre-Condition
-| User does not have an account yet
+| 
+* User does not have an account yet
+* User is logged out
 |-
 | Post-Condition
 | User account is created
 |-
 | Basic Flow
 |
-# User starts application (System)
-# System presents the log-in screen
 # User clicks <code>create account button</code>
-# System redirects registration form
-# User enters: Username Email Phone number password Option between Care Provider or Patient
-# System validates user account creation choices
+# System redirects to account creation form
+# User enters their username, password, email, phone number, and user type (Care Provider or Patient)
+# System validates user account creation form choices
 # System accepts user choice
-# System redirects to log-in screen
-# User enters username and password
-# System validates login
-# User is brought to home screen
+# System redirects to account creation success screen
 |-
 | Alternate Flow
 |
@@ -90,7 +87,12 @@ Phone number was invalid
 | User is logged in
 |-
 | Basic Flow
-| TODO
+| 
+TODO
+# System presents the log-in screen
+# User enters username and password
+# System validates login
+# System redirects to home screen
 |-
 | Alternate Flow
 | TODO
@@ -131,7 +133,9 @@ Phone number was invalid
 | User is logged out (not logged in)
 |-
 | Basic Flow
-| TODO
+| 
+TODO
+# System presents the log-in screen
 |-
 | Alternate Flow
 | TODO
