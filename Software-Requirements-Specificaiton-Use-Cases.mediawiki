@@ -475,6 +475,44 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #TODO ===
+{| class="wikitable"
+|-
+| Name
+| List Patients assigned to Care Providers 
+|-
+| Goals
+| TODO
+|-
+| Participating Actors
+| Care Provider
+|-
+| Triggers
+| 
+TODO
+|-
+| Pre-Condition
+| 
+* User is a Care Provider
+|-
+| Post-Condition
+| Patients the Care Provider User is assigned to are listed
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
 = Document Info =
 
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
