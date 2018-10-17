@@ -366,6 +366,43 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #TODO ===
+{| class="wikitable"
+|-
+| Name
+| Add Comment Record to Medical Problem
+|-
+| Goals
+| TODO
+|-
+| Participating Actors
+| Care Provider
+|-
+| Triggers
+| 
+* User selects a medical problem from their list of problems 
+* User clicks the <code>add comment record button</code>
+|-
+| Pre-Condition
+| Problem exists
+|-
+| Post-Condition
+| Comment record added
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+
 ===  Use Case #7 ===
 {| class="wikitable"
 |-
