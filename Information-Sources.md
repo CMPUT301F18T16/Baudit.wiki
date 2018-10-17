@@ -1,3 +1,6 @@
+## Open Source License
+- [MIT License](https://github.com/CMPUT301F18T16/Baudit/blob/master/LICENSE)
+
 ## Internal Project Sources
 Links to Baudit's own information or project specifications is listed below:
  
