@@ -7,15 +7,16 @@ Prepared by [Nathan Klapstein](https://github.com/nklapste)
 2018-10-16 
 
 ## TODO:
-- reference use cases
-- provide formal requirements
-- proofread document
-- add proof of concept details
-- resolve and internal TODOs within this document
-- remove any `--edit` notes within this document
-- validate that all components of this document are properly filled
-- validate that this document meets the requirements of Project Part 2
-- validate that this document maintains the IEEE standard of a SRS
+- [ ] reference use cases
+- [ ] provide formal requirements
+- [ ] proofread document
+- [ ] add proof of concept details
+- [ ] resolve and internal TODOs within this document
+- [ ] remove any `--edit` notes within this document
+- [ ] validate that all components of this document are properly filled
+- [ ] validate that this document meets the requirements of Project Part 2
+- [ ] validate that this document maintains the IEEE standard of a SRS
+- [ ] delete this TODO block when all previous TODOs are complete
 
 ## Document Mentions
 This document is adapted from [SRS-Template](https://github.com/jam01/SRS-Template) by [jam01](https://github.com/jam01)
