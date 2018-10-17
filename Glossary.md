@@ -7,6 +7,9 @@ Definitions that are within the scope and usage of the Baudit application and it
   <dt></dt>
   <dd></dd>
 
+  <dt>Account</dt>
+  <dd>TODO</dd>
+
   <dt>User</dt>
   <dd>TODO</dd>
 
