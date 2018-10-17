@@ -9,7 +9,7 @@ Links to external projects or information used to develop Baudit is listed below
 - [Android developers documentation](https://developer.android.com/docs/)
 - [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin)
 
-## Useful informational references
+## Useful Informational References
 Links to informational references on notable skin issues that can be tracked with Baudit is listed below:
 
 - [Moles, Freckles, and Skin Tags](https://www.webmd.com/skin-problems-and-treatments/guide/moles-freckles-skin-tags#1)
