@@ -60,6 +60,44 @@ Phone number was invalid
 
 ----
 
+===  Use Case #TODO ===
+{| class="wikitable"
+|-
+| Name
+| Edit Account
+|-
+| Goals
+|
+* User can edit their account details
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| TODO
+|-
+| Pre-Condition
+| 
+TODO
+|-
+| Post-Condition
+| User account is created
+|-
+| Basic Flow
+|
+|-
+| Alternate Flow
+|
+|-
+| Exceptions
+|
+|-
+| Qualities
+|
+|}
+
+----
+
 ===  Use Case #2.a ===
 {| class="wikitable"
 |-
