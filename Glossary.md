@@ -4,7 +4,7 @@ A definition list of technical and non-technical terms used within Baudit is not
 Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
 
 ### Account
-An established relationship between a user and a network used to store a username, password, and other information
+an established relationship between a user and a network used to store a username, password, and other information
 
 ### User
 a person who uses a computer
@@ -25,22 +25,22 @@ a record of a patient's medical problems
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
 
 ### Benign tumor
-A tumor that does not metastasize or invade and destroy adjacent normal tissue
+a tumor that does not metastasize or invade and destroy adjacent normal tissue
 
 ### Malignant tumor
-A tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic
+a tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic
 
 ### Melanin
-Any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin
+any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin
 
 ### Melanocytes
-A cell producing and containing melanin
+a cell producing and containing melanin
 
 ### Melanoma
-Any of several types of skin tumors characterized by the malignant growth of melanocytes
+any of several types of skin tumors characterized by the malignant growth of melanocytes
 
 ### Premalignant tumor
-A tumor that appears to be developing properties of cancer
+a tumor that appears to be developing properties of cancer
 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
