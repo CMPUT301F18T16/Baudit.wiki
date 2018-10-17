@@ -1,6 +1,25 @@
 A definition list of technical and non-technical terms used within Baudit is noted below:
 
+## Application Terminology
+Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
+
+<dl>
+  <dt></dt>
+  <dd></dd>
+
+  <dt>User</dt>
+  <dd>TODO</dd>
+
+  <dt>Patient</dt>
+  <dd>TODO</dd>
+
+  <dt>Care Taker</dt>
+  <dd>TODO</dd>
+</dl>
+
 ## Medical Terminology
+Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
+
 <dl>
   <dt></dt>
   <dd></dd>
@@ -25,5 +44,7 @@ A definition list of technical and non-technical terms used within Baudit is not
 </dl>
 
 ## Technical Terminology
+Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
 
 ## Other Terminology
+Definitions that fail to meet the above definition categories are listed below:
