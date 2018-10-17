@@ -27,14 +27,17 @@ TODO update
 |-
 | Basic Flow
 |
-* System presents the log-in screen
-* User clicks <code>create account button</code>
-* System directs registration form
-* User enters: Username Email Phone number Option between Care Provider or Patient
-* System accepts user choice
-* System redirects to log-in screen
-* User enters username
-* User is brought to home screen
+# User starts application (System)
+# System presents the log-in screen
+# User clicks <code>create account button</code>
+# System redirects registration form
+# User enters: Username Email Phone number password Option between Care Provider or Patient
+# System validates user account creation choices
+# System accepts user choice
+# System redirects to log-in screen
+# User enters username and password
+# System validates login
+# User is brought to home screen
 |-
 | Alternate Flow
 |
@@ -168,10 +171,10 @@ User must be looking at his/her problem list
 |-
 | Basic Flow
 |
-* User clicks the <code>add problem button</code>
-* System directs user to <code>add problem page</code>
-* User enters: Description Title 
-* User is brought back to the main screen with new problem added to list
+# User clicks the <code>add problem button</code>
+# System directs user to <code>add problem page</code>
+# User enters: Description Title 
+# User is brought back to the main screen with new problem added to list
 |-
 | Alternate Flow
 |
@@ -215,13 +218,13 @@ User taps and holds a specific medical problem from the list of problems and cli
 |-
 | Basic Flow
 |
-* User taps and holds a certain medical problem
-* System shows <code>edit problem button</code> option
-* User clicks on <code>edit problem button</code>
-* System directs to <code>edit problem page</code>
-* User changes Description Title
-* System takes user back to list of problems page
-* System displays updated list of problems page
+# User taps and holds a certain medical problem
+# System shows <code>edit problem button</code> option
+# User clicks on <code>edit problem button</code>
+# System directs to <code>edit problem page</code>
+# User changes Description Title
+# System takes user back to list of problems page
+# System displays updated list of problems page
 |-
 | Alternate Flow
 |
