@@ -9,6 +9,8 @@ The major use cases and user stories that need to be done for project part 4.
 
 ## Use Cases
 
+[SRS Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Software-Requirements-Specificaiton-Use-Cases)
+
 ## Other Requirements
 
 # Project Part 5 Requirements
@@ -19,5 +21,7 @@ The major use cases and user stories that need to be done for project part 5. Co
 ## User Stories
 
 ## Use Cases
+
+[SRS Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Software-Requirements-Specificaiton-Use-Cases)
 
 ## Other Requirements
