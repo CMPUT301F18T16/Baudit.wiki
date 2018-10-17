@@ -8,6 +8,7 @@ Prepared by [Nathan Klapstein](https://github.com/nklapste)
 
 ## TODO:
 - [ ] reference use cases
+- [ ] reference user stories
 - [ ] provide formal requirements
 - [ ] proofread document
 - [ ] add proof of concept details
