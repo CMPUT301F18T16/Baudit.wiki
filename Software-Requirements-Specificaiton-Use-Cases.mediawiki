@@ -392,7 +392,9 @@ User enters too many characters for title
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
 
 == Use Case Template ==
+Below is a template for a use case item to be added within this document:
 
+<pre>
 ===  Use Case Title ===
 {| class="wikitable"
 |-
@@ -426,3 +428,4 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 | Qualities
 |
 |}
+</pre>
