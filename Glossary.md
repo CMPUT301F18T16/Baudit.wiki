@@ -1,11 +1,29 @@
-benign tumor - a tumor that does not metastasize or invade and destroy adjacent normal tissue
+A definition list of technical and non-technical terms used within Baudit is noted below:
 
-malignant tumor - a tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic
+## Medical Terminology
+<dl>
+  <dt></dt>
+  <dd></dd>
+  
+  <dt>Benign tumor</dt>
+  <dd>A tumor that does not metastasize or invade and destroy adjacent normal tissue</dd>
+ 
+  <dt>Malignant tumor</dt>
+  <dd>A tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic</dd>
 
-melanin - any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin
+  <dt>Melanin</dt>
+  <dd>Any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin</dd>
 
-melanocytes - a cell producing and containing melanin 
+  <dt>Melanocytes</dt>
+  <dd>A cell producing and containing melanin</dd>
 
-melanoma - any of several types of skin tumors characterized by the malignant growth of melanocytes
+  <dt>Melanoma</dt>
+  <dd>Any of several types of skin tumors characterized by the malignant growth of melanocytes</dd>
 
-premalignant tumor - a tumor that appears to be developing properties of cancer
+  <dt>Premalignant tumor</dt>
+  <dd>A tumor that appears to be developing properties of cancer</dd>
+</dl>
+
+## Technical Terminology
+
+## Other Terminology
