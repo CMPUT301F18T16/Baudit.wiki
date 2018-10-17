@@ -587,6 +587,43 @@ TODO
 |}
 
 ----
+
+===  Use Case #TODO ===
+{| class="wikitable"
+|-
+| Name
+| View Username or Account Contact Information
+|-
+| Goals
+|
+|-
+| Participating Actors
+|
+|-
+| Triggers
+|
+|-
+| Pre-Condition
+|
+|-
+| Post-Condition
+|
+|-
+| Basic Flow
+|
+|-
+| Alternate Flow
+|
+|-
+| Exceptions
+|
+|-
+| Qualities
+|
+|}
+
+----
+
 ===  Use Case #TODO ===
 {| class="wikitable"
 |-
