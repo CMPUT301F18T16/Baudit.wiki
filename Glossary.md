@@ -15,6 +15,12 @@ Definitions that are within the scope and usage of the Baudit application and it
 
   <dt>Care Taker</dt>
   <dd>TODO</dd>
+
+  <dt>Medical Problem</dt>
+  <dd>TODO</dd>
+
+  <dt>Medical Problem Record</dt>
+  <dd>TODO</dd>
 </dl>
 
 ## Medical Terminology
