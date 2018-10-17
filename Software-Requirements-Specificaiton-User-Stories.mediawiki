@@ -1,5 +1,5 @@
 = User Stories = 
-The list of requirements specification user story items are noted below:
+The list of requirements specification user story items is noted below:
 
 = Document Info =
 
