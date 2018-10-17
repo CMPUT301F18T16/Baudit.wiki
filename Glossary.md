@@ -55,5 +55,15 @@ Definitions within that have a direct medical nature and are independent of the 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
 
+<dl>
+  <dt></dt>
+  <dd></dd>
+</dl>
+
 ## Other Terminology
 Definitions that fail to meet the above definition categories are listed below:
+
+<dl>
+  <dt></dt>
+  <dd></dd>
+</dl>
