@@ -4,22 +4,22 @@ A definition list of technical and non-technical terms used within Baudit is not
 Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
 
 ### Account
-TODO
+An established relationship between a user and a network used to store a username, password, and other information
 
 ### User
-TODO
+a person who uses a computer
 
 ### Patient
-TODO
+a person who is under medical care or treatment
 
 ### Care Taker
-TODO
+one that gives physical or emotional care and support
 
 ### Medical Problem
-TODO
+a state in which you are unable to function normally and without pain
 
 ### Medical Problem Record
-TODO
+a record of a patient's medical problems
 
 ## Medical Terminology
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
