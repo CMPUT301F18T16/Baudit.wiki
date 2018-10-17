@@ -59,7 +59,89 @@ Phone number was invalid
 
 ----
 
-===  Use Case #2 ===
+===  Use Case #2.a ===
+{| class="wikitable"
+|-
+| Name
+| Login Into Account
+|-
+| Goals
+| 
+* User can login into theiraccount 
+* Logged in user can then access their private data
+* Login maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>login button</code>
+|-
+| Pre-Condition
+| 
+* User has a account
+* User is not logged in
+|-
+| Post-Condition
+| User is logged in
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
+===  Use Case #2.b ===
+{| class="wikitable"
+|-
+| Name
+| Logout of Account
+|-
+| Goals
+| 
+* User can logout from their account 
+* Logged out user revokes their access from their private data
+* Logout maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>logout button</code>
+|-
+| Pre-Condition
+| 
+* User has a account
+* User is logged in
+|-
+| Post-Condition
+| User is logged out (not logged in)
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
+
+===  Use Case #3 ===
 {| class="wikitable"
 |-
 | Name
@@ -108,7 +190,7 @@ n/a
 
 ----
 
-===  Use Case #3 ===
+===  Use Case #4 ===
 {| class="wikitable"
 |-
 | Name
@@ -159,7 +241,7 @@ User enters too many characters for title
 
 ----
 
-===  Use Case #4 ===
+===  Use Case #5 ===
 {| class="wikitable"
 |-
 | Name
@@ -195,7 +277,7 @@ User enters too many characters for title
 
 ----
 
-===  Use Case #5 ===
+===  Use Case #6 ===
 {| class="wikitable"
 |-
 | Name
@@ -233,7 +315,7 @@ User enters too many characters for title
 
 ----
 
-===  Use Case #6 ===
+===  Use Case #7 ===
 {| class="wikitable"
 |-
 | Name
@@ -269,7 +351,7 @@ User enters too many characters for title
 
 ----
 
-===  Use Case #7 ===
+===  Use Case #8 ===
 {| class="wikitable"
 |-
 | Name
