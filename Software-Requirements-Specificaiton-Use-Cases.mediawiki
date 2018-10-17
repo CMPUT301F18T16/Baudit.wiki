@@ -1,8 +1,8 @@
 == Use Cases == 
 The list of requirements specification use case items is noted below:
 
+===  Use Case #1 ===
 {| class="wikitable"
-!colspan="6"|Use Case #1
 |-
 | Name
 | Create Account
@@ -59,8 +59,8 @@ Phone number was invalid
 
 ----
 
+===  Use Case #2 ===
 {| class="wikitable"
-!colspan="6"|Use Case #2
 |-
 | Name
 | Add Medical Problem
@@ -108,8 +108,8 @@ n/a
 
 ----
 
+===  Use Case #3 ===
 {| class="wikitable"
-!colspan="6"|Use Case #3
 |-
 | Name
 | Edit Medical Problem
@@ -159,8 +159,8 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #4 ===
 {| class="wikitable"
-!colspan="6"|Use Case #4
 |-
 | Name
 | Add Record to Medical Problem
@@ -195,8 +195,8 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #5 ===
 {| class="wikitable"
-!colspan="6"|Use Case #5
 |-
 | Name
 | Edit Record of Medical Problem
@@ -233,8 +233,8 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #6 ===
 {| class="wikitable"
-!colspan="6"|Use Case #6
 |-
 | Name
 | List Account's Medical Problems
@@ -269,8 +269,8 @@ User enters too many characters for title
 
 ----
 
+===  Use Case #7 ===
 {| class="wikitable"
-!colspan="6"|Use Case #7
 |-
 | Name
 | List Account's Medical Problem's Records
@@ -305,11 +305,15 @@ User enters too many characters for title
 
 ----
 
+= Document Info =
+
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
 
+== Use Case Template ==
+
+===  Use Case Title ===
 Use Case template table:
 {| class="wikitable"
-!colspan="6"|Use Case Title
 |-
 | Name
 | 
