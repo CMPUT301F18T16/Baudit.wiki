@@ -365,6 +365,43 @@ User enters too many characters for title
 |}
 
 ----
+===  Use Case #TODO ===
+{| class="wikitable"
+|-
+| Name
+| Assign Patient to Care Provider
+|-
+| Goals
+| TODO
+|-
+| Participating Actors
+| Care Provider
+|-
+| Triggers
+| 
+TODO
+|-
+| Pre-Condition
+| 
+* User is a Care Provider
+|-
+| Post-Condition
+| Patient is added to the list of patients assigned to the Care Provider
+|-
+| Basic Flow
+| TODO
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|}
+
+----
 
 ===  Use Case #TODO ===
 {| class="wikitable"
