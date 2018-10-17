@@ -157,7 +157,7 @@ TODO
 |-
 | Goals
 |
-* User can add a problem to the problem list
+* User (Patient) can add a medical problem to the medical problem list
 |-
 | Participating Actors
 | Patient
@@ -205,7 +205,7 @@ n/a
 | Edit Medical Problem
 |-
 | Goals
-| User can edit previously added medical problems
+| User (Patient) can edit previously added medical problems
 |-
 | Participating Actors
 | Patient
@@ -245,6 +245,49 @@ User enters too many characters for title
 |
 * Maximum length of description is at least 300 characters
 * Maximum length of problem title is at least 30 characters
+|}
+
+----
+
+===  Use Case #4 TODO ===
+{| class="wikitable"
+|-
+| Name
+| Delete Medical Problem
+|-
+| Goals
+| User (Patient) can delete previously added medical problems
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|
+* User selects a medical problem from their list of problems 
+* User clicks the <code>delete problem button</code>
+|-
+| Pre-Condition
+| Problem exists
+|-
+| Post-Condition
+| Problem deleted
+|-
+| Basic Flow
+|
+# User taps and holds a certain medical problem
+# System shows <code>delete problem button</code> option
+# User clicks on <code>delete problem button</code>
+# System deletes medical problem
+# System displays updated list of problems page
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+| n/a
+|-
+| Qualities
+| n/a
 |}
 
 ----
