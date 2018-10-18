@@ -7,13 +7,15 @@ Definitions that are within the scope and usage of the Baudit application and it
 an established relationship between a user and a network used to store a username, password, and other information
 
 ### User
-A person who uses a computer
+A individual who is directly interacting with Baudit on their local device such as a Android phone.
 
 ### Patient
-A person who is under medical care or treatment
+A User who is registered to a Patient account within Baudit.
+TODO: who is under medical care or treatment
 
 ### Care Taker
-One that gives physical or emotional care and support
+A User who is registered to a Care Provider account within Baudit.
+TODO: One that gives physical or emotional care and support
 
 ### Medical Problem
 A state in which you are unable to function normally and without pain
@@ -31,22 +33,22 @@ TODO
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
 
 ### Benign tumor
-a tumor that does not metastasize or invade and destroy adjacent normal tissue
+A tumor that does not metastasize or invade and destroy adjacent normal tissue
 
 ### Malignant tumor
-a tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic
+A tumor characterized by uncontrolled growth; cancerous, invasive, or metastatic
 
 ### Melanin
-any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin
+Any of a class of insoluble pigments, found in all forms of animal life, that account for the dark color of skin
 
 ### Melanocytes
-a cell producing and containing melanin
+A cell producing and containing melanin
 
 ### Melanoma
-any of several types of skin tumors characterized by the malignant growth of melanocytes
+Any of several types of skin tumors characterized by the malignant growth of melanocytes
 
 ### Premalignant tumor
-a tumor that appears to be developing properties of cancer
+A tumor that appears to be developing properties of cancer
 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
