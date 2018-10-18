@@ -106,8 +106,8 @@ TODO
 |-
 | Goals
 | 
-* User can login into theiraccount 
-* Logged in user can then access their private data
+* User can login into their account 
+* Logged in user obtains access their private data
 * Login maintains security for both the system and the user
 |-
 | Participating Actors
@@ -139,7 +139,7 @@ TODO
 | TODO
 |-
 | Qualities
-| TODO
+| n/a
 |}
 
 ----
@@ -172,17 +172,18 @@ TODO
 |-
 | Basic Flow
 | 
-TODO
+# User hits the <code>logout button</code>
+# System logs the user out and de-authenticates them from both the local and remote system
 # System presents the log-in screen
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
-| TODO
+| n/a
 |-
 | Qualities
-| TODO
+| n/a
 |}
 
 ----
@@ -195,7 +196,7 @@ TODO
 |-
 | Goals
 |
-* User (Patient) can add a medical problem to the medical problem list
+* User (Patient) can add a medical problem to their medical problem list
 |-
 | Participating Actors
 | Patient
@@ -206,7 +207,7 @@ User clicks the <code>add problem button</code>
 |-
 | Pre-Condition
 |
-User must be looking at his/her problem list
+User must be looking at their medical problem list
 |-
 | Post-Condition
 |  A new problem is added to the list with date description and title
@@ -219,8 +220,7 @@ User must be looking at his/her problem list
 # User is brought back to the main screen with new problem added to list
 |-
 | Alternate Flow
-|
-n/a
+| n/a
 |-
 | Exceptions
 |
@@ -237,6 +237,7 @@ n/a
 ----
 
 ===  Use Case #4 ===
+TODO: exceptions
 {| class="wikitable"
 |-
 | Name
@@ -250,7 +251,7 @@ n/a
 |-
 | Triggers
 |
-User taps and holds a specific medical problem from the list of problems and clicks the <code>edit problem button</code>
+User (Patient) taps and holds a medical problem from their list of medical problems and clicks the <code>edit problem button</code>
 |-
 | Pre-Condition
 | Problem exists
@@ -261,7 +262,7 @@ User taps and holds a specific medical problem from the list of problems and cli
 | Basic Flow
 |
 # User taps and holds a certain medical problem
-# System shows <code>edit problem button</code> option
+# System shows <code>edit problem button</code>
 # User clicks on <code>edit problem button</code>
 # System directs to <code>edit problem page</code>
 # User changes Description Title
@@ -269,8 +270,7 @@ User taps and holds a specific medical problem from the list of problems and cli
 # System displays updated list of problems page
 |-
 | Alternate Flow
-|
-n/a
+| n/a
 |-
 | Exceptions
 |
@@ -301,8 +301,7 @@ User enters too many characters for title
 |-
 | Triggers
 |
-* User selects a medical problem from their list of problems 
-* User clicks the <code>delete problem button</code>
+* User selects a medical problem from their list of problems  User clicks the <code>delete problem button</code>
 |-
 | Pre-Condition
 | Problem exists
@@ -343,7 +342,7 @@ User enters too many characters for title
 | Patient
 |-
 | Triggers
-| TODO
+| User (Patient) taps and holds a medical problem from the list of medical problems and clicks the <code>add record button</code>
 |-
 | Pre-Condition
 | Problem exists
@@ -379,10 +378,11 @@ User enters too many characters for title
 | Patient
 |-
 | Triggers
-| TODO
+| User taps and holds a medical problem record from the list of medical problem's records and clicks the <code>edit record button</code>
 |-
 | Pre-Condition
 | 
+* User owns selected record
 * Problem exists
 * Record exists
 |-
@@ -417,7 +417,7 @@ User enters too many characters for title
 |-
 | Triggers
 | 
-TODO
+User (Care Provider) taps and holds a Patient from the list of Patients and clicks the <code>assign patient to me button</code>
 |-
 | Pre-Condition
 | 
@@ -455,8 +455,7 @@ TODO
 |-
 | Triggers
 | 
-* User selects a medical problem from their list of problems 
-* User clicks the <code>add comment record button</code>
+User (Care Provider_ selects a medical problem from their list of problems and clicks the <code>add comment record button</code>
 |-
 | Pre-Condition
 | Problem exists
@@ -491,7 +490,7 @@ TODO
 | TODO
 |-
 | Triggers
-| TODO
+| 
 |-
 | Pre-Condition
 | User has an account
@@ -557,14 +556,14 @@ TODO
 | List Patients assigned to Care Providers 
 |-
 | Goals
-| TODO
+| The list of Patients assigned to the User (Care Provider) are displayed
 |-
 | Participating Actors
 | Care Provider
 |-
 | Triggers
 | 
-TODO
+The User (Care Provider) browses to the list of assigned Patients activity
 |-
 | Pre-Condition
 | 
@@ -595,31 +594,31 @@ TODO
 | View Username or Account Contact Information
 |-
 | Goals
-|
+| Whenever a username is shown, it is possible to obtain the username's corresponding contact information.
 |-
 | Participating Actors
-|
+| User (Patient or Care Provider)
 |-
 | Triggers
-|
+| TODO
 |-
 | Pre-Condition
-|
+| TODO
 |-
 | Post-Condition
-|
+| TODO
 |-
 | Basic Flow
-|
+| TODO
 |-
 | Alternate Flow
-|
+| TODO
 |-
 | Exceptions
-|
+| TODO
 |-
 | Qualities
-|
+| TODO
 |}
 
 ----
@@ -631,31 +630,32 @@ TODO
 | Search for Problem or Record
 |-
 | Goals
-|
+| A user is able to search for a Medical Problem or Medical Problem Record and if results are found display them
 |-
 | Participating Actors
-|
+| User (Patient or Care Provider)
 |-
 | Triggers
-|
+| TODO
 |-
 | Pre-Condition
-|
+| 
+* User is logged in
 |-
 | Post-Condition
-|
+| TODO
 |-
 | Basic Flow
-|
+| TODO
 |-
 | Alternate Flow
-|
+| TODO
 |-
 | Exceptions
-|
+| TODO
 |-
 | Qualities
-|
+| TODO
 |}
 
 ----
