@@ -257,6 +257,9 @@ Invalid description was entered
 * Maximum length of description is at least 300 characters
 * Maximum length of problem title is at least 30 characters
 * A timestamp is displayed when a problem is created
+|-
+| Related Artifacts
+| [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010101 US-01.01.01]
 |}
 
 ----
@@ -858,5 +861,8 @@ Below is a template for a use case item to be added within this document:
 |-
 | Qualities
 |
+|-
+| Related Artifacts
+| [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-EXAMPLE US-EXAMPLE]
 |}
 </pre>
