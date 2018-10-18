@@ -7,19 +7,25 @@ Definitions that are within the scope and usage of the Baudit application and it
 an established relationship between a user and a network used to store a username, password, and other information
 
 ### User
-a person who uses a computer
+A person who uses a computer
 
 ### Patient
-a person who is under medical care or treatment
+A person who is under medical care or treatment
 
 ### Care Taker
-one that gives physical or emotional care and support
+One that gives physical or emotional care and support
 
 ### Medical Problem
-a state in which you are unable to function normally and without pain
+A state in which you are unable to function normally and without pain
+
+### Medical Problem List
+TODO
 
 ### Medical Problem Record
-a record of a patient's medical problems
+A record of a patient's medical problems
+
+### Medical Problem Record List
+TODO
 
 ## Medical Terminology
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
