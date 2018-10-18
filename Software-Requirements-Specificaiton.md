@@ -9,7 +9,7 @@ Prepared by [Nathan Klapstein](https://github.com/nklapste)
 2018-10-16 
 
 ## TODO:
-- [ ] reference use cases
+- [x] reference use cases
 - [ ] reference user stories
 - [ ] provide formal requirements
 - [ ] proofread document
@@ -97,10 +97,14 @@ https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary
 List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.
 
 -- edit Nathan
-#### TODO: 
-* maybe we should consolidate our references
 
-The global references for the software can be found at:
+Internal requirement documents for the software:
+* [Wiki Home](https://github.com/CMPUT301F18T16/Baudit/wiki)
+* [User Stories](https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories)
+* [Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Use-Cases)
+* [Release Planning](https://github.com/CMPUT301F18T16/Baudit/wiki/Release-Planning)
+
+Global references page for the software:
 https://github.com/CMPUT301F18T16/Baudit/wiki/Information-Sources
 
 ### 1.5 Overview
@@ -166,6 +170,10 @@ l) Endmessages. -->
 
 #### 3.1.1 User interfaces
 Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.
+
+The software shall conform to the UI standards provided by [Material Design](https://material.io/design/).
+
+The software shall conform to the UI standards provided by [Android](https://developer.android.com/guide/topics/ui/).
 
 #### 3.1.1 Hardware interfaces
 Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.
@@ -267,14 +275,13 @@ The software shall provide effective development documentation in the form of ex
 The software's source code shall incorporate elements of Object-Orientation (OO) to ensure ease of maintenance.
 
 #### 3.5.4 Reusability
-
--- edit Nathan
-
 Due to the software being an open-source app under a MIT license shall be open for re-use in both legal terms and development terms. Source code for the software shall be free to investigate and extend upon for personal/commercial usage.
 
 Efforts should be made within the development of the software to ensure source code is easy to extend upon for both internal and external teams.
 
 The software's source code shall incorporate elements of Object-Orientation (OO) to ensure ease of reuse.
+
+Also see the software's [Reuse Statement](https://github.com/CMPUT301F18T16/Baudit/wiki/Reuse-Statement) page.
 
 #### 3.5.5 Portability
 Specify attributes of software that relate to the ease of porting the software to other host machines and/or operating systems.
