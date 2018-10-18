@@ -439,7 +439,12 @@ User (Care Provider) taps and holds a Patient from the list of Patients and clic
 | Patient is added to the list of patients assigned to the Care Provider
 |-
 | Basic Flow
-| TODO
+|
+TODO
+# User taps and holds Patient in the list of patients 
+# User clicks <code>assign patient to me button</code>
+# System accepts user choice
+# User is brought back to the Patient list page and the selected patient is added  to the Care Provider's list of Patients
 |-
 | Alternate Flow
 | TODO
