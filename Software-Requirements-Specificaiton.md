@@ -86,12 +86,7 @@ Identify the product whose software requirements are specified in this document,
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 
--- edit Nathan
-#### TODO: 
-* maybe we should consolidate our glossary
-
-The global glossary for the software can be found at:
-https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary
+See the software's global [glossary](https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary)
 
 ### 1.4 References
 List any other documents or Web addresses to which this SRS refers. These may include user interface style guides, contracts, standards, system requirements specifications, use case documents, or a vision and scope document. Provide enough information so that the reader could access a copy of each reference, including title, author, version number, date, and source or location.
@@ -281,7 +276,7 @@ Efforts should be made within the development of the software to ensure source c
 
 The software's source code shall incorporate elements of Object-Orientation (OO) to ensure ease of reuse.
 
-Also see the software's [Reuse Statement](https://github.com/CMPUT301F18T16/Baudit/wiki/Reuse-Statement) page.
+See the software's global [Reuse Statement](https://github.com/CMPUT301F18T16/Baudit/wiki/Reuse-Statement) page.
 
 #### 3.5.5 Portability
 Specify attributes of software that relate to the ease of porting the software to other host machines and/or operating systems.
