@@ -196,7 +196,7 @@ TODO
 |-
 | Goals
 |
-* User (Patient) can add a medical problem to their medical problem list
+* User (Patient) can add a Medical Problem to their Medical Problem List
 |-
 | Participating Actors
 | Patient
@@ -455,7 +455,7 @@ User (Care Provider) taps and holds a Patient from the list of Patients and clic
 |-
 | Triggers
 | 
-User (Care Provider_ selects a medical problem from their list of problems and clicks the <code>add comment record button</code>
+User (Care Provider selects a medical problem from their list of problems and clicks the <code>add comment record button</code>
 |-
 | Pre-Condition
 | Problem exists
