@@ -243,7 +243,7 @@ n/a
 | Edit Medical Problem
 |-
 | Goals
-| User (Patient) can edit previously added medical problems
+| User (Patient) can edit previously added medical problems that they have permission too
 |-
 | Participating Actors
 | Patient
@@ -337,7 +337,7 @@ User enters too many characters for title
 | Add Record to Medical Problem
 |-
 | Goals
-| TODO
+| User (Patient) adds a record to one of their medical problems
 |-
 | Participating Actors
 | Patient
@@ -373,7 +373,7 @@ User enters too many characters for title
 | Edit Record of Medical Problem
 |-
 | Goals
-| TODO
+| User (Patient) edits a record on one of their medical problems
 |-
 | Participating Actors
 | Patient
@@ -448,7 +448,7 @@ TODO
 | Add Comment Record to Medical Problem
 |-
 | Goals
-| TODO
+| A Comment Record created by the Care Provider is added to the Patient's Medical Problem
 |-
 | Participating Actors
 | Care Provider
@@ -661,7 +661,6 @@ TODO
 ----
 
 = Document Info =
-
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
 
 == Use Case Template ==
