@@ -1,21 +1,18 @@
 # User Stories 
 The list of requirements specification user story items is noted below:
 
-# Document Info 
-
-This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
-
-## User story 3.2
-As a user I would like the app to record my mood
-
 **TODO format this**
 
-Task Basics
+**TODO sort by project part order**
 
-## US 01.01.01
+## Project Part 4
+
+## Project Part 5
+
+### US 01.01.01
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 
-## US 01.01.02 (added 2018-02-14)
+### US 01.01.02 (added 2018-02-14)
 As a patient, I want the maximum length of the task title to be at least 30 characters.
 
 US 01.01.03 (added 2018-02-14)
@@ -112,7 +109,7 @@ As a care provider, I want to add patients that I am assigned to.
 
 US 07.01.01
 
-As a care provider, I want to want to browse my patients problems.
+As a care provider, I want to browse my patients problems.
 
 US 07.01.01
 
