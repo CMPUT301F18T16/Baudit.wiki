@@ -261,7 +261,7 @@ User (Patient) taps and holds a medical problem from their list of medical probl
 |-
 | Basic Flow
 |
-# User taps and holds a certain medical problem
+# User taps and holds a medical problem
 # System shows <code>edit problem button</code>
 # User clicks on <code>edit problem button</code>
 # System directs to <code>edit problem page</code>
@@ -311,7 +311,7 @@ User enters too many characters for title
 |-
 | Basic Flow
 |
-# User taps and holds a certain medical problem
+# User taps and holds a medical problem
 # System shows <code>delete problem button</code> option
 # User clicks on <code>delete problem button</code>
 # System deletes medical problem
@@ -351,7 +351,13 @@ User enters too many characters for title
 | Record added
 |-
 | Basic Flow
-| TODO
+| 
+# User taps and holds a medical problem
+# System shows <code>add record button</code> option
+# User clicks on <code>add record button</code>
+# System directs user to <code>add record page</code>
+# User enters: TODO
+# User is brought back to the main medical problem with new record added to the medical problem 
 |-
 | Alternate Flow
 | TODO
@@ -390,7 +396,13 @@ User enters too many characters for title
 | Record Edited
 |-
 | Basic Flow
-| TODO
+| 
+# User taps and holds a medical problem record
+# System shows <code>edit record button</code> option
+# User clicks on <code>edit record button</code>
+# System directs user to <code>edit record page</code>
+# User enters: TODO
+# User is brought back to the medical problem with edited record updated to the medical problem 
 |-
 | Alternate Flow
 | TODO
