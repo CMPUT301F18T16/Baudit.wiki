@@ -207,17 +207,18 @@ User clicks the <code>add problem button</code>
 |-
 | Pre-Condition
 |
-User must be looking at their medical problem list
+User must be looking at their Medical Problem list
 |-
 | Post-Condition
-|  A new problem is added to the list with date description and title
+|  A new Medical Problem is added to the list with date description and title
 |-
 | Basic Flow
 |
 # User clicks the <code>add problem button</code>
 # System directs user to <code>add problem page</code>
 # User enters: Description Title 
-# User is brought back to the main screen with new problem added to list
+# System adds the newly defined Medical Problem added to the list Users list of Medical Problems
+# User is brought back to the Medical Problem list
 |-
 | Alternate Flow
 | n/a
@@ -315,7 +316,7 @@ User enters too many characters for title
 # System shows <code>delete problem button</code> option
 # User clicks on <code>delete problem button</code>
 # System deletes medical problem
-# System displays updated list of problems page
+# System displays updated list of Medical Problems page
 |-
 | Alternate Flow
 | n/a
@@ -441,7 +442,7 @@ User (Care Provider) taps and holds a Patient from the list of Patients and clic
 | Basic Flow
 |
 TODO
-# User taps and holds Patient in the list of patients 
+# User taps and holds a Patient in the list of patients 
 # User clicks <code>assign patient to me button</code>
 # System accepts user choice
 # User is brought back to the Patient list page and the selected patient is added  to the Care Provider's list of Patients
@@ -516,7 +517,10 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | Medical Problems related to the user's account are listed
 |-
 | Basic Flow
-| TODO
+|
+# System is instructed to display the list of Medical Problems related to the User
+# System checks if the local list of Medical Problems related to the User is up to date with the remote
+# System displays the list of Medical Problems related to the User
 |-
 | Alternate Flow
 | TODO
@@ -552,7 +556,10 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | The selected Medical Problem's records are listed
 |-
 | Basic Flow
-| TODO
+| 
+# System is instructed to display the list of Medical Problem's Records related to a Medical Problem
+# System checks if the local list of the Medical Problem's Records related to a Medical Problem is up to date with the remote
+# System displays the list of Medical Problem's Records related to a Medical Problem
 |-
 | Alternate Flow
 | TODO
@@ -590,7 +597,10 @@ The User (Care Provider) browses to the list of assigned Patients activity
 | Patients the Care Provider User is assigned to are listed
 |-
 | Basic Flow
-| TODO
+| 
+# System is instructed to display the list of Patients assigned to the Care Provider
+# System checks if the local list of Patients assigned to the Care Provider is up to date with the remote
+# System displays the list of Patients assigned to the Care Provider
 |-
 | Alternate Flow
 | TODO
