@@ -33,7 +33,7 @@ TODO update
 # System redirects to account creation form
 # User enters their username, password, email, phone number, and user type (Care Provider or Patient)
 # System validates user account creation form choices
-# System accepts user choice
+# System creates account and updates remote
 # System redirects to account creation success screen
 |-
 | Alternate Flow
@@ -45,6 +45,8 @@ User is care provider
 |-
 | Exceptions
 |
+User is offline
+* System prompts the user to become online before creating an account
 Username provided is invalid
 * System prompts the user to enter a valid username
 Username is already taken
@@ -68,11 +70,11 @@ Phone number is invalid
 {| class="wikitable"
 |-
 | Name
-| Edit Account
+| Edit Account Contact Information
 |-
 | Goals
 |
-* User can edit their account details
+* User can edit their account's contact information
 |-
 | Participating Actors
 | User (Patient or Care Provider)
@@ -82,13 +84,20 @@ Phone number is invalid
 |-
 | Pre-Condition
 | 
-TODO
+* User is logged in
 |-
 | Post-Condition
-| User account is created
+| User account's contact information is edited and saved
 |-
 | Basic Flow
 |
+TODO
+# User clicks <code>edit contact information button</code>
+# System redirects to the <code>edit contact information page</code>
+# User enters edits to their account's contact information
+# User clicks <code>save contact information button</code>
+# System validates user account's contact information edits
+# System updates the account's contact information on local and remote
 |-
 | Alternate Flow
 |
@@ -132,15 +141,19 @@ TODO
 | 
 TODO
 # System presents the log-in screen
-# User enters username and password
-# System validates login
+# User enters username and password (login)
+# System validates login via remote authentication server
+# System stores a offline authentication token to on local
 # System redirects to home screen
 |-
 | Alternate Flow
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System validates if the user has a offline authentication token on local
+* System validates login via offline authentication token
 |-
 | Qualities
 | n/a
@@ -178,13 +191,16 @@ TODO
 | 
 # User hits the <code>logout button</code>
 # System logs the user out and de-authenticates them from both the local and remote system
+# System invalidates any offline authentication token(s) on local
 # System presents the log-in screen
 |-
 | Alternate Flow
 | n/a
 |-
 | Exceptions
-| n/a
+|
+User is offline
+* System logs the user out and de-authenticates them from only the local
 |-
 | Qualities
 | n/a
@@ -219,9 +235,9 @@ User must be looking at their Medical Problem list
 | Basic Flow
 |
 # User clicks the <code>add problem button</code>
-# System directs user to <code>add problem page</code>
+# System redirects to the <code>add problem page</code>
 # User enters: Description Title 
-# System adds the newly defined Medical Problem added to the list Users list of Medical Problems
+# System adds the newly defined Medical Problem added to the list Users list of Medical Problems on local and remote
 # User is brought back to the Medical Problem list
 |-
 | Alternate Flow
@@ -266,11 +282,13 @@ User (Patient) taps and holds a medical problem from their list of medical probl
 |-
 | Basic Flow
 |
+TODO
 # User taps and holds a medical problem
 # System shows <code>edit problem button</code>
-# User clicks on <code>edit problem button</code>
-# System directs to <code>edit problem page</code>
-# User changes Description Title
+# User clicks the <code>edit problem button</code>
+# System redirects to the <code>edit problem page</code>
+# User changes: Description Title
+# System validates user's Medical Problem edits
 # System takes user back to list of problems page
 # System displays updated list of problems page
 |-
@@ -309,7 +327,8 @@ User enters too many characters for title
 * User selects a medical problem from their list of problems  User clicks the <code>delete problem button</code>
 |-
 | Pre-Condition
-| Problem exists
+| 
+* Problem exists
 |-
 | Post-Condition
 | Problem deleted
@@ -357,11 +376,13 @@ User enters too many characters for title
 |-
 | Basic Flow
 | 
+TODO
 # User taps and holds a medical problem
 # System shows <code>add record button</code> option
 # User clicks on <code>add record button</code>
-# System directs user to <code>add record page</code>
+# System redirects to the <code>add record page</code>
 # User enters: TODO
+# System validates user's Medical Problem Record addition
 # User is brought back to the main medical problem with new record added to the medical problem 
 |-
 | Alternate Flow
@@ -402,11 +423,13 @@ User enters too many characters for title
 |-
 | Basic Flow
 | 
+TODO
 # User taps and holds a medical problem record
 # System shows <code>edit record button</code> option
 # User clicks on <code>edit record button</code>
-# System directs user to <code>edit record page</code>
+# System redirects to the <code>edit record page</code>
 # User enters: TODO
+# System validates user's Medical Problem Record edits
 # User is brought back to the medical problem with edited record updated to the medical problem 
 |-
 | Alternate Flow
@@ -439,6 +462,7 @@ User (Care Provider) taps and holds a Patient from the list of Patients and clic
 | Pre-Condition
 | 
 * User is a Care Provider
+* User is logged in
 |-
 | Post-Condition
 | Patient is added to the list of patients assigned to the Care Provider
@@ -448,14 +472,17 @@ User (Care Provider) taps and holds a Patient from the list of Patients and clic
 TODO
 # User taps and holds a Patient in the list of patients 
 # User clicks <code>assign patient to me button</code>
-# System accepts user choice
-# User is brought back to the Patient list page and the selected patient is added  to the Care Provider's list of Patients
+# System adds Patient to list of Patients assigned to the Care Provider on both local and remote
+# User is brought back to the Patient list page
 |-
 | Alternate Flow
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System applies update to list of Patients assigned to the Care Provider only to local 
+* System makes note to update remote's list of Patients assigned to the Care Provider when possible
 |-
 | Qualities
 | TODO
@@ -486,13 +513,25 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | Comment record added
 |-
 | Basic Flow
-| TODO
+| 
+TODO
+# User taps and holds a medical problem
+# System shows <code>add comment record button</code> option
+# User clicks on <code>add comment record button</code>
+# System redirects to the <code>add comment record page</code>
+# User enters: TODO
+# System validates user's Medical Problem Comment Record
+# System adds Medical Problem Comment Record on local and remote
+# User is brought back to the main medical problem with new comment record added to the medical problem 
 |-
 | Alternate Flow
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System adds Medical Problem Comment Record only to local 
+* System makes note to add Medical Problem Comment Record to the Medical Problem on remote when possible
 |-
 | Qualities
 | TODO
@@ -509,19 +548,22 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | List all the medical problems for a related account
 |-
 | Participating Actors
-| TODO
+| User (Patient or Care Provider)
 |-
 | Triggers
 | 
 |-
 | Pre-Condition
-| User has an account
+| 
+* User has an account
+* User is logged in
 |-
 | Post-Condition
 | Medical Problems related to the user's account are listed
 |-
 | Basic Flow
 |
+TODO
 # System is instructed to display the list of Medical Problems related to the User
 # System checks if the local list of Medical Problems related to the User is up to date with the remote
 # System displays the list of Medical Problems related to the User
@@ -530,7 +572,9 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System only displays the list of Medical Problem related to the User from local
 |-
 | Qualities
 | TODO
@@ -548,7 +592,7 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | List all the records for a related medical problem
 |-
 | Participating Actors
-| TODO
+| User (Patient or Care Provider)
 |-
 | Triggers
 | TODO
@@ -561,6 +605,7 @@ User (Care Provider selects a medical problem from their list of problems and cl
 |-
 | Basic Flow
 | 
+TODO
 # System is instructed to display the list of Medical Problem's Records related to a Medical Problem
 # System checks if the local list of the Medical Problem's Records related to a Medical Problem is up to date with the remote
 # System displays the list of Medical Problem's Records related to a Medical Problem
@@ -569,7 +614,9 @@ User (Care Provider selects a medical problem from their list of problems and cl
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System only displays the list of Medical Problem's Records related to a Medical Problem from local
 |-
 | Qualities
 | TODO
@@ -610,7 +657,9 @@ The User (Care Provider) browses to the list of assigned Patients activity
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System only displays the list of Patients assigned to the Care Provider from local
 |-
 | Qualities
 | TODO
@@ -631,22 +680,29 @@ The User (Care Provider) browses to the list of assigned Patients activity
 | User (Patient or Care Provider)
 |-
 | Triggers
-| TODO
+| User clicks on a username
 |-
 | Pre-Condition
-| TODO
+| User is logged in
 |-
 | Post-Condition
-| TODO
+| The contact information of a username is displayed
 |-
 | Basic Flow
-| TODO
+| 
+# System is instructed to display a username's contact information
+# System queries local and/or remote for the contact information on the specified username
+# System displays username's contact information
 |-
 | Alternate Flow
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System only queries local for the contact information on the specified username
+No contact information is found for the specified username
+* System prompts user that no contact information was found
 |-
 | Qualities
 | TODO
@@ -674,16 +730,23 @@ The User (Care Provider) browses to the list of assigned Patients activity
 * User is logged in
 |-
 | Post-Condition
-| TODO
+|  Medical Problem(s) and/or Medical Problem Record(s) found by the search are displayed
 |-
 | Basic Flow
-| TODO
+| 
+# System is instructed to search for Medical Problem(s) and/or Medical Problem Record(s) with a given search query
+# System applies search query to both local and remote
+# System displays search results
 |-
 | Alternate Flow
 | TODO
 |-
 | Exceptions
-| TODO
+| 
+User is offline
+* System applies search query only on local 
+No Medical Problem(s) or Medical Problem Record(s) are found using the specified search
+* System prompts user that no Medical Problem or Medical Problem Record was found
 |-
 | Qualities
 | TODO
