@@ -45,13 +45,17 @@ User is care provider
 |-
 | Exceptions
 |
-Username provided was invalid
-* System prompts the user to enter username again
+Username provided is invalid
+* System prompts the user to enter a valid username
 Username is already taken
-* System prompts the user to enter username again
-Email provided was invalid
-* System prompts the user to enter email again
-Phone number was invalid
+* System prompts the user to enter a different valid username
+Password provided is invalid
+* System prompts the user to enter a valid password
+Email provided is invalid
+* System prompts the user to enter a valid email
+Email provided is already taken
+* System prompts the user to enter a different  valid email
+Phone number is invalid
 * System prompts the user to phone number again
 |-
 | Qualities
