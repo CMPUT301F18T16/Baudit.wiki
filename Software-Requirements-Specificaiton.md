@@ -1,5 +1,7 @@
 # Software Requirements Specification
 
+**NOTE THIS DOCUMENT IS A WORK IN PROGRESS**
+
 ## For Baudit
 Version 0.0.0
 Prepared by [Nathan Klapstein](https://github.com/nklapste)  
