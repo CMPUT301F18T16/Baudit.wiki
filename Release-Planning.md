@@ -17,7 +17,7 @@ Project Part 0 has a deadline of **2018-09-28**.
 
 Project Part 0 encompasses project and group creation. 
 
-Also see the [Project Part 0 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/7).
+Also see the [Project Part 0 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/8).
 
 # Project Part 1 Requirements
 **COMPLETED**
