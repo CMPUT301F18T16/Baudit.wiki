@@ -573,6 +573,52 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
+=== UC-06.01.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| List Patients assigned to Care Providers
+|-
+| Goals
+| The list of Patients assigned to the User (Care Provider) are displayed
+|-
+| Participating Actors
+| Care Provider
+|-
+| Triggers
+|
+User (Care Provider) requests the list of assigned Patients
+|-
+| Pre-Condition
+|
+* User is a Care Provider
+|-
+| Post-Condition
+| Patients the Care Provider User is assigned to are listed
+|-
+| Basic Flow
+|
+# System is instructed to display the list of Patients assigned to the Care Provider
+# System obtains the list of Patients assigned to the Care Provider from local and remote
+# System displays the list of Patients assigned to the Care Provider
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+|
+User is offline
+* System obtains the list of Patients assigned to the Care Provider from only local
+|-
+| Qualities
+| TODO
+* Patient’s listed in alphabetic order
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-060101 US-06.01.01]
+|}
+
 === UC-07.01.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
@@ -617,6 +663,52 @@ User is offline
 | Qualities
 | TODO
 Patient’s listed in alphabetic order
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
+|}
+
+=== UC-07.02.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| List Patients
+|-
+| Goals
+| The list of Patients are displayed
+|-
+| Participating Actors
+| Care Provider
+|-
+| Triggers
+|
+User (Care Provider) requests the list of Patients
+|-
+| Pre-Condition
+|
+* User is a Care Provider
+|-
+| Post-Condition
+| List of all Patient accounts are listed
+|-
+| Basic Flow
+|
+# System is instructed to display the list of Patients
+# System obtains the list of Patients from local and remote
+# System displays the list of Patients
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+|
+User is offline
+* System obtains the list of Patients from only local
+|-
+| Qualities
+| TODO
+* Patient’s listed in alphabetic order
 |-
 | Related Artifacts
 |
@@ -678,99 +770,110 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 |}
 
-=== UC-06.01.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| List Patients assigned to Care Providers 
-|-
-| Goals
-| The list of Patients assigned to the User (Care Provider) are displayed
-|-
-| Participating Actors
-| Care Provider
-|-
-| Triggers
-| 
-User (Care Provider) requests the list of assigned Patients
-|-
-| Pre-Condition
-| 
-* User is a Care Provider
-|-
-| Post-Condition
-| Patients the Care Provider User is assigned to are listed
-|-
-| Basic Flow
-| 
-# System is instructed to display the list of Patients assigned to the Care Provider
-# System obtains the list of Patients assigned to the Care Provider from local and remote
-# System displays the list of Patients assigned to the Care Provider
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System obtains the list of Patients assigned to the Care Provider from only local
-|-
-| Qualities
-| TODO
-* Patient’s listed in alphabetic order
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-060101 US-06.01.01]
-|}
-
-=== UC-07.02.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| List Patients
-|-
-| Goals
-| The list of Patients are displayed
-|-
-| Participating Actors
-| Care Provider
-|-
-| Triggers
-| 
-User (Care Provider) requests the list of Patients
-|-
-| Pre-Condition
-| 
-* User is a Care Provider
-|-
-| Post-Condition
-| List of all Patient accounts are listed
-|-
-| Basic Flow
-| 
-# System is instructed to display the list of Patients
-# System obtains the list of Patients from local and remote
-# System displays the list of Patients
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System obtains the list of Patients from only local
-|-
-| Qualities
-| TODO
-* Patient’s listed in alphabetic order
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
-|}
-
 == Project Part 5 ==
+
+=== UC-03.03.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Login Into Account
+|-
+| Goals
+|
+* User can login into their account
+* Logged in user obtains access their private data
+* Login maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>login button</code>
+|-
+| Pre-Condition
+|
+* User has a account
+* User is not logged in
+|-
+| Post-Condition
+| User is logged in
+|-
+| Basic Flow
+|
+TODO
+# User clicks the <code>login button</code>
+# System presents the log-in screen
+# User enters username and password (login)
+# System validates login via remote authentication server
+# System stores a offline authentication token to on local
+# System redirects to home screen
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+|
+User is offline
+* System validates if the user has a offline authentication token on local
+* System validates login via offline authentication token
+User enters invalid login
+* System rejects login attempt
+* System prompts user that a invalid username or password was entered
+|-
+| Qualities
+| n/a
+|-
+| Related Artifacts
+|
+|}
+
+=== UC-03.04.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Logout of Account
+|-
+| Goals
+|
+* User can logout from their account
+* Logged out user revokes their access from their private data
+* Logout maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>logout button</code>
+|-
+| Pre-Condition
+|
+* User has a account
+* User is logged in
+|-
+| Post-Condition
+| User is logged out (not logged in)
+|-
+| Basic Flow
+|
+# User clicks the <code>logout button</code>
+# System de-authenticates the user from both the local and remote system
+# System invalidates any offline authentication token(s) on local
+# System presents the log-in screen
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+User is offline
+* System logs the user out and de-authenticates them from only the local
+|-
+| Qualities
+| n/a
+|-
+| Related Artifacts
+|
+|}
 
 === UC-04.01.01 ===
 {| class="wikitable" style="width: 85%;"
@@ -818,109 +921,6 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
-|}
-
-=== UC-03.03.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| Login Into Account
-|-
-| Goals
-| 
-* User can login into their account 
-* Logged in user obtains access their private data
-* Login maintains security for both the system and the user
-|-
-| Participating Actors
-| User(Patient or Care Provider)
-|-
-| Triggers
-| User clicks the <code>login button</code>
-|-
-| Pre-Condition
-| 
-* User has a account
-* User is not logged in
-|-
-| Post-Condition
-| User is logged in
-|-
-| Basic Flow
-| 
-TODO
-# User clicks the <code>login button</code>
-# System presents the log-in screen
-# User enters username and password (login)
-# System validates login via remote authentication server
-# System stores a offline authentication token to on local
-# System redirects to home screen
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System validates if the user has a offline authentication token on local
-* System validates login via offline authentication token
-User enters invalid login
-* System rejects login attempt
-* System prompts user that a invalid username or password was entered
-|-
-| Qualities
-| n/a
-|-
-| Related Artifacts
-|
-|}
-
-=== UC-03.04.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| Logout of Account
-|-
-| Goals
-| 
-* User can logout from their account 
-* Logged out user revokes their access from their private data
-* Logout maintains security for both the system and the user
-|-
-| Participating Actors
-| User(Patient or Care Provider)
-|-
-| Triggers
-| User clicks the <code>logout button</code>
-|-
-| Pre-Condition
-| 
-* User has a account
-* User is logged in
-|-
-| Post-Condition
-| User is logged out (not logged in)
-|-
-| Basic Flow
-| 
-# User clicks the <code>logout button</code>
-# System de-authenticates the user from both the local and remote system
-# System invalidates any offline authentication token(s) on local
-# System presents the log-in screen
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-User is offline
-* System logs the user out and de-authenticates them from only the local
-|-
-| Qualities
-| n/a
-|-
-| Related Artifacts
-|
 |}
 
 = Document Info =
