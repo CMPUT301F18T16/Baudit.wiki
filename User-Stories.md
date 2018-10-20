@@ -2,6 +2,7 @@
 The list of requirements specification user story items is noted below:
 
 ## Project Part 4
+The below use cases will be implemented within the completion of Project Part 4.
 
 ### Task Basics
 
@@ -91,10 +92,10 @@ As a care provider, I want to view a list of patients I am assigned to.
 #### US-07.01.01
 As a care provider, I want to add patients that I am assigned to.
 
-#### US-07.01.01
+#### US-07.02.01
 As a care provider, I want to want to browse my patients problems.
 
-#### US-07.01.01
+#### US-07.03.01
 As a care provider, I want to add comment records to my patients’ problems
 
 ### Photographs
@@ -114,6 +115,7 @@ As a patient or care provider, I want to view any attached photograph for a reco
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 ## Project Part 5
+The below use cases will be implemented within the completion of Project Part 5.
 
 ### Body-location
 
