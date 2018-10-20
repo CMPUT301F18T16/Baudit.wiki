@@ -7,7 +7,7 @@ The list of requirements specification user story items is noted below:
 
 ## Project Part 4
 
-### ** TASK BASICS**
+### **TASK BASICS**
 ### US 01.01.01
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 #### US 01.01.02 (added 2018-02-14)
@@ -62,7 +62,7 @@ As a patient or care provider, I want to, whenever a username is shown, be able 
 #### US 06.01.01
 As a care provider, I want to view a list of patients I am assigned to.
 
-### Care Provider
+### **Care Provider**
 #### US 07.01.01
 As a care provider, I want to add patients that I am assigned to.
 #### US 07.01.01
