@@ -4,30 +4,28 @@ A definition list of technical and non-technical terms used within Baudit is not
 Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
 
 ### Account
-an established relationship between a user and a network used to store a username, password, and other information
+A storage of a username, password, type of account and other information that can be connected to a User.
 
 ### User
 A individual who is directly interacting with Baudit on their local device such as a Android phone.
 
 ### Patient
 A User who is registered to a Patient account within Baudit.
-TODO: who is under medical care or treatment
 
 ### Care Taker
 A User who is registered to a Care Provider account within Baudit.
-TODO: One that gives physical or emotional care and support
 
 ### Medical Problem
-A state in which you are unable to function normally and without pain
+A issue related to the Patient's health.
 
 ### Medical Problem List
-TODO
+A list of the Patient's medical problem(s).
 
 ### Medical Problem Record
-A record of a patient's medical problems
+A record of a Patient's medical problem(s) that a Care Provider can access.
 
 ### Medical Problem Record List
-TODO
+A list of a Patient's medical problem(s) that a Care Provider can access. 
 
 ## Medical Terminology
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
@@ -49,6 +47,11 @@ Any of several types of skin tumors characterized by the malignant growth of mel
 
 ### Premalignant tumor
 A tumor that appears to be developing properties of cancer
+
+### References Used for Medical Terms: 
+dictionary.com https://www.dictionary.com/
+
+MedicalNewsToday https://www.medicalnewstoday.com/articles/249141.php
 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
