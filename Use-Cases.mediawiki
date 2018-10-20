@@ -318,7 +318,7 @@ User is offline
 | Qualities
 | TODO
 * Maximum length of comment is 300 characters
-* Photo is over 65536 bytes in size-
+* Photo is under 65536 bytes in size
 * Timestamp is created and saved to record
 |-
 | Related Artifacts
