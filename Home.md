@@ -14,7 +14,7 @@ Listed below is an index of internal GitHub Wiki pages and other documents that 
 * [StoryBoard](https://github.com/CMPUT301F18T16/Baudit/wiki/Storyboard)
 
 ## Non-Wiki Pages
-* [Readme](https://github.com/CMPUT301F18T16/Baudit/blob/master/README.md)
+* [README](https://github.com/CMPUT301F18T16/Baudit/blob/master/README.md)
 * [Baudit JavaDoc](https://cmput301f18t16.github.io/Baudit/)
 * [Code of Conduct](https://github.com/CMPUT301F18T16/Baudit/blob/master/CODE_OF_CONDUCT.md)
 * [Contributing Guidelines](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md)
