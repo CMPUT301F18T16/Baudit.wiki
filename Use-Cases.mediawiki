@@ -712,7 +712,7 @@ User is offline
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070201 US-07.02.01]
 |}
 
 === UC-07.03.01 TODO ===
@@ -768,6 +768,8 @@ User is offline
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020801 US-02.08.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070301 US-07.03.01]
 |}
 
 == Project Part 5 ==
