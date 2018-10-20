@@ -5,10 +5,10 @@ Listed below is an index of internal GitHub Wiki pages and repository files that
 # Table of Contents
 
 ## Wiki Pages
-* [Software Requirements Specification](https://github.com/CMPUT301F18T16/Baudit/wiki/Software-Requirements-Specificaiton)
-   * [Glossary](https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary)
-   * [User Stories](https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories)
-   * [Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Use-Cases)
+* [Glossary](https://github.com/CMPUT301F18T16/Baudit/wiki/Glossary)
+* [Release-Planning](https://github.com/CMPUT301F18T16/Baudit/wiki/Release-Planning)
+* [User Stories](https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories)
+* [Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Use-Cases)
 * [Reuse Statement](https://github.com/CMPUT301F18T16/Baudit/wiki/Reuse-Statement/_edit)
 * [Interface Mockup](https://github.com/CMPUT301F18T16/Baudit/wiki/Interface-Mockup)
 * [StoryBoard](https://github.com/CMPUT301F18T16/Baudit/wiki/Storyboard)
