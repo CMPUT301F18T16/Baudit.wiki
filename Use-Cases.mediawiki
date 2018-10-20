@@ -1,5 +1,5 @@
 = Use Cases =
-The list of requirements specification use case items is noted below:
+Use case items for Baudit are noted below:
 
 == Project Part 4 ==
 The below use cases will be implemented within Project Part 4.
