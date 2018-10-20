@@ -331,6 +331,7 @@ User enters too many characters for title
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010301 US-01.03.01]
 |}
 
 ----
@@ -380,6 +381,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010401 US-01.04.01]
 |}
 
 ----
@@ -431,6 +433,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010501 US-01.05.01]
 |}
 
 ----
@@ -586,6 +589,7 @@ User is offline
 |-
 | Related Artifacts
 |
+
 |}
 
 
@@ -911,6 +915,7 @@ Below is a template for a use case item to be added within this document:
 |
 |-
 | Related Artifacts
-| [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-EXAMPLE US-EXAMPLE]
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-EXAMPLE US-EXAMPLE]
 |}
 </pre>
