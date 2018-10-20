@@ -1,8 +1,10 @@
 = Use Cases =
 The list of requirements specification use case items is noted below:
-== Project Part 4 ==
 == Project Part 5 ==
-===  Use Case #1 ===
+
+== Project Part 4 ==
+
+===  UC 01.01.01 ===
 TODO update
 {| class="wikitable"
 |-
@@ -59,56 +61,12 @@ Phone number is invalid
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
-----
-
-===  Use Case #TODO ===
-{| class="wikitable"
-|-
-| Name
-| Edit Account Contact Information
-|-
-| Goals
-|
-* User can edit their account's contact information
-|-
-| Participating Actors
-| User (Patient or Care Provider)
-|-
-| Triggers
-| User clicks <code>edit contact information button</code>
-|-
-| Pre-Condition
-| 
-* User is logged in
-|-
-| Post-Condition
-| User account's contact information is edited and saved
-|-
-| Basic Flow
-|
-TODO
-# User clicks <code>edit contact information button</code>
-# System redirects to the <code>edit contact information page</code>
-# User enters edits to their account's contact information
-# User clicks <code>save contact information button</code>
-# System validates user account's contact information edits
-# System updates the account's contact information on local and remote
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-| TODO
-|-
-| Qualities
-| TODO
-|}
-
-----
-
-===  Use Case #2.a ===
+===  UC 01.01.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -158,11 +116,12 @@ User enters invalid login
 |-
 | Qualities
 | n/a
+|-
+| Related Artifacts
+|
 |}
 
-----
-
-===  Use Case #2.b ===
+===  UC 01.01.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -205,11 +164,60 @@ User is offline
 |-
 | Qualities
 | n/a
+|-
+| Related Artifacts
+|
+|}
+
+===  UC TODO ===
+{| class="wikitable"
+|-
+| Name
+| Edit Account Contact Information
+|-
+| Goals
+|
+* User can edit their account's contact information
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| User clicks <code>edit contact information button</code>
+|-
+| Pre-Condition
+|
+* User is logged in
+|-
+| Post-Condition
+| User account's contact information is edited and saved
+|-
+| Basic Flow
+|
+TODO
+# User clicks <code>edit contact information button</code>
+# System redirects to the <code>edit contact information page</code>
+# User enters edits to their account's contact information
+# User clicks <code>save contact information button</code>
+# System validates user account's contact information edits
+# System updates the account's contact information on local and remote
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+| TODO
+|-
+| Qualities
+| TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
 
-===  Use Case #3 ===
+===  UC 01.01.04 ===
 {| class="wikitable"
 |-
 | Name
@@ -259,7 +267,10 @@ Invalid description was entered
 * A timestamp is displayed when a problem is created
 |-
 | Related Artifacts
-| [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010101 US-01.01.01]
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010101 US-01.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010102 US-01.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010103 US-01.01.03]
 |}
 
 ----
@@ -317,6 +328,9 @@ User enters too many characters for title
 |
 * Maximum length of description is at least 300 characters
 * Maximum length of problem title is at least 30 characters
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -363,6 +377,9 @@ User is offline
 |-
 | Qualities
 | n/a
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -411,6 +428,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -462,6 +482,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -508,6 +531,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -557,6 +583,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 
@@ -602,6 +631,10 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010201 US-01.02.01]
 |}
 
 ----
@@ -645,6 +678,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -688,6 +724,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -731,6 +770,9 @@ User is offline
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -774,6 +816,9 @@ No contact information is found for the specified username
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
@@ -818,6 +863,9 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |-
 | Qualities
 | TODO
+|-
+| Related Artifacts
+|
 |}
 
 ----
