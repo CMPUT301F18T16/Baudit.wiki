@@ -10,6 +10,31 @@ The only deadline/timeline definitions for Baudit are on the Projects level. Thu
 ## Project Completion
 Projects are considered complete when all issues assigned to project are considered completed or differed to another project.
 
+# Project Part 0 Requirements
+**COMPLETED**
+
+Project Part 0 has a deadline of **2018-09-28**.
+
+Project Part 0 encompasses project and group creation. 
+
+Also see the [Project Part 0 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/7).
+
+# Project Part 1 Requirements
+**COMPLETED**
+
+Project Part 1 has a deadline of **2018-10-12**.
+
+Project Part 1 encompasses initial project collaboration. 
+
+Also see the [Project Part 1 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/7).
+
+# Project Part 2 Requirements
+Project Part 2 has a deadline of **2018-10-22**.
+
+Project Part 2 encompasses requirements specification, project planning, and initial documentation. 
+
+Also see the [Project Part 2 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/3).
+
 # Project Part 3 Requirements
 Project Part 3 has a deadline of **2018-11-02**.
 
@@ -19,6 +44,9 @@ Also see the [Project Part 3 Progress Board](https://github.com/CMPUT301F18T16/B
 
 # Project Part 4 Requirements
 Project Part 4 has a deadline of **2018-11-20**.
+
+Project Part 4 encompasses initial technical and requirements implementation. 
+Additionally, the delivery of a prototype-level Baudit application meeting the majority of software requirements is required.
 
 Also see the [Project Part 4 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/5).
 
@@ -32,6 +60,9 @@ The use cases to be fulfilled for project part 4 are listed at:
 
 # Project Part 5 Requirements
 Project Part 5 has a deadline of **2018-12-03**.
+
+Project Part 5 encompasses final technical and requirements implementation. 
+Additionally, the delivery of a production-level Baudit application meeting all the software requirements is required.
 
 Components deferred from Project Part 4 also reside here.
 
