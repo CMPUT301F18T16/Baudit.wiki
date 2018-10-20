@@ -1,1 +1,1 @@
-Baudit Wiki Copyright © 2018 CMPUT301F18T16
+[Baudit Wiki](https://github.com/CMPUT301F18T16/Baudit/wiki) Copyright © 2018 [CMPUT301F18T16](https://github.com/CMPUT301F18T16)
