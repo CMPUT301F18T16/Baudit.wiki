@@ -7,7 +7,7 @@ The list of requirements specification user story items is noted below:
 
 ## Project Part 4
 
-###TASK BASICS###
+###TASK BASICS
 ####US 01.01.01
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 ####US 01.01.02 (added 2018-02-14)
