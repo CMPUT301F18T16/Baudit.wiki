@@ -67,7 +67,7 @@ Phone number is invalid
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
 |}
 
-=== UC-03.01.02 ===
+=== UC-03.02.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -172,7 +172,7 @@ Invalid description was entered
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-01.01.02 ===
+=== UC-01.03.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -232,7 +232,7 @@ User enters too many characters for title
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-01.01.03 ===
+=== UC-01.04.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -281,7 +281,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-02.01.01 ===
+=== UC-02.02.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -341,7 +341,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-02.02.01 ===
+=== UC-02.02.01 TODO ===
 {| class="wikitable"
 |-
 | Name
@@ -452,7 +452,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC-01.05.01 TODO ===
+=== UC-07.03.01 TODO ===
 {| class="wikitable"
 |-
 | Name
@@ -503,7 +503,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 |}
 
-=== UC-01.02.04 ===
+=== UC-01.02.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -552,7 +552,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC-01.03.03 ===
+=== UC-02.01.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -642,7 +642,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC-07.02.02 ===
+=== UC-06.01.01 ===
 {| class="wikitable"
 |-
 | Name
