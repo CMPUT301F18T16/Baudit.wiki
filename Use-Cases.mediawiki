@@ -115,6 +115,51 @@ TODO
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030201 US-03.02.01]
 |}
 
+=== UC-03.03.01 ===
+{| class="wikitable"
+|-
+| Name
+| View Username or Account Contact Information
+|-
+| Goals
+| Whenever a username is shown, it is possible to obtain the username's corresponding contact information.
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| User clicks on a username
+|-
+| Pre-Condition
+| User is logged in
+|-
+| Post-Condition
+| The contact information of a username is displayed
+|-
+| Basic Flow
+| 
+# System is instructed to display a username's contact information
+# System queries local and remote for the contact information on the specified username
+# System displays username's contact information
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| 
+User is offline
+* System only queries local for the contact information on the specified username
+No contact information is found for the specified username
+* System prompts user that no contact information was found
+|-
+| Qualities
+| TODO
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030301 US-03.03.01]
+|}
+
 === UC-01.01.01 ===
 {| class="wikitable"
 |-
@@ -330,6 +375,52 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
+
+=== UC-02.01.01 ===
+{| class="wikitable"
+|-
+| Name
+| List Medical Problem's Records
+|-
+| Goals
+| List all the Records for a related Medical Problem
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| 
+User (Patient or Care Provider) requests the list Medical Problem's Records related to a Medical Problem
+|-
+| Pre-Condition
+| User has an account
+|-
+| Post-Condition
+| The selected Medical Problem's records are listed
+|-
+| Basic Flow
+| 
+TODO
+# System is instructed to display the list of Medical Problem's Records related to a Medical Problem
+# System obtains the list of the Medical Problem's Records related to a Medical Problem from local and remote
+# System displays the list of Medical Problem's Records related to a Medical Problem
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| 
+User is offline
+* System obtains the list of Medical Problem's Records related to a Medical Problem from only local
+|-
+| Qualities
+| TODO
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020101 US-02.01.01]
+|}
+
 === UC-02.02.01 ===
 {| class="wikitable"
 |-
@@ -390,7 +481,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-02.02.01 TODO ===
+=== UC-02.03.01 TODO ===
 {| class="wikitable"
 |-
 | Name
@@ -552,96 +643,6 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 |}
 
-=== UC-02.01.01 ===
-{| class="wikitable"
-|-
-| Name
-| List Medical Problem's Records
-|-
-| Goals
-| List all the Records for a related Medical Problem
-|-
-| Participating Actors
-| User (Patient or Care Provider)
-|-
-| Triggers
-| 
-User (Patient or Care Provider) requests the list Medical Problem's Records related to a Medical Problem
-|-
-| Pre-Condition
-| User has an account
-|-
-| Post-Condition
-| The selected Medical Problem's records are listed
-|-
-| Basic Flow
-| 
-TODO
-# System is instructed to display the list of Medical Problem's Records related to a Medical Problem
-# System obtains the list of the Medical Problem's Records related to a Medical Problem from local and remote
-# System displays the list of Medical Problem's Records related to a Medical Problem
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System obtains the list of Medical Problem's Records related to a Medical Problem from only local
-|-
-| Qualities
-| TODO
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020101 US-02.01.01]
-|}
-
-=== UC-07.02.01 ===
-{| class="wikitable"
-|-
-| Name
-| List Patients
-|-
-| Goals
-| The list of Patients are displayed
-|-
-| Participating Actors
-| Care Provider
-|-
-| Triggers
-| 
-User (Care Provider) requests the list of Patients
-|-
-| Pre-Condition
-| 
-* User is a Care Provider
-|-
-| Post-Condition
-| List of all Patient accounts are listed
-|-
-| Basic Flow
-| 
-# System is instructed to display the list of Patients
-# System obtains the list of Patients from local and remote
-# System displays the list of Patients
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System obtains the list of Patients from only local
-|-
-| Qualities
-| TODO
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
-|}
-
 === UC-06.01.01 ===
 {| class="wikitable"
 |-
@@ -687,32 +688,34 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-060101 US-06.01.01]
 |}
 
-=== UC-03.02.01 ===
+=== UC-07.02.01 ===
 {| class="wikitable"
 |-
 | Name
-| View Username or Account Contact Information
+| List Patients
 |-
 | Goals
-| Whenever a username is shown, it is possible to obtain the username's corresponding contact information.
+| The list of Patients are displayed
 |-
 | Participating Actors
-| User (Patient or Care Provider)
+| Care Provider
 |-
 | Triggers
-| User clicks on a username
+| 
+User (Care Provider) requests the list of Patients
 |-
 | Pre-Condition
-| User is logged in
+| 
+* User is a Care Provider
 |-
 | Post-Condition
-| The contact information of a username is displayed
+| List of all Patient accounts are listed
 |-
 | Basic Flow
 | 
-# System is instructed to display a username's contact information
-# System queries local and remote for the contact information on the specified username
-# System displays username's contact information
+# System is instructed to display the list of Patients
+# System obtains the list of Patients from local and remote
+# System displays the list of Patients
 |-
 | Alternate Flow
 | TODO
@@ -720,16 +723,14 @@ User is offline
 | Exceptions
 | 
 User is offline
-* System only queries local for the contact information on the specified username
-No contact information is found for the specified username
-* System prompts user that no contact information was found
+* System obtains the list of Patients from only local
 |-
 | Qualities
 | TODO
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030301 US-03.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
 == Project Part 5 ==
