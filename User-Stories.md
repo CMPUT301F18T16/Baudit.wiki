@@ -6,7 +6,7 @@ The below user stories will be implemented within Project Part 4.
 ### Task Basics
 
 #### US-01.01.01
-As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
+As a patient, I want to record my problems, each denoted with a title, date started, and a brief description.
 
 #### US-01.01.02 
 As a patient, I want the maximum length of the task title to be at least 30 characters.
