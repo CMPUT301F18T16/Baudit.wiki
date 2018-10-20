@@ -11,14 +11,14 @@ The only deadline/timeline definitions for Baudit are on the Projects level. Thu
 Projects are considered complete when all issues assigned to project are considered completed or differed to another project.
 
 # Project Part 3 Requirements
-Project Part 3's components has a deadline of **2018-10-02**.
+Project Part 3 has a deadline of **2018-10-02**.
 
 Project Part 3 encompasses technical specification design and drafting. 
 
 Also see the [Project Part 3 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/4).
 
 # Project Part 4 Requirements
-Project Part 4's components has a deadline of **2018-11-20**.
+Project Part 4 has a deadline of **2018-11-20**.
 
 Also see the [Project Part 4 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/5).
 
@@ -31,7 +31,7 @@ The use cases to be fulfilled for project part 4 are listed at:
 * [Project Part 4 Use Cases](https://github.com/CMPUT301F18T16/Baudit/wiki/Use-Cases#project-part-4)
 
 # Project Part 5 Requirements
-Project Part 4's components has a deadline of **2018-12-03**.
+Project Part 5 has a deadline of **2018-12-03**.
 
 Components deferred from Project Part 4 also reside here.
 
