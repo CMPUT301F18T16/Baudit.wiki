@@ -3,176 +3,6 @@ The list of requirements specification use case items is noted below:
 
 == Project Part 4 ==
 
-=== UC-03.01.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| Create Account
-|-
-| Goals
-|
-* User can create a new account
-* Option to create a Care Provider or a Patient account
-|-
-| Participating Actors
-| User (Patient or Care Provider)
-|-
-| Triggers
-| User clicks the <code>create account button</code>
-|-
-| Pre-Condition
-| 
-* User does not have an account yet
-* User is logged out
-|-
-| Post-Condition
-| User account is created
-|-
-| Basic Flow
-|
-# User clicks <code>create account button</code>
-# System redirects to account creation form
-# User enters their username, password, email, phone number, and user type (Care Provider or Patient)
-# System validates user account creation form choices
-# System creates account and updates remote
-# System redirects to account creation success screen
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-User is offline
-* System prompts the user to become online before creating an account
-Username provided is invalid
-* System prompts the user to enter a valid username
-Username is already taken
-* System prompts the user to enter a different valid username
-Password provided is invalid
-* System prompts the user to enter a valid password
-Email provided is invalid
-* System prompts the user to enter a valid email
-Email provided is already taken
-* System prompts the user to enter a different  valid email
-Phone number is invalid
-* System prompts the user to phone number again
-|-
-| Qualities
-| 
-TODO
-* Maximum length of username is 25 characters
-* Maximum length of password is 25 characters
-* Phone number follows rfc standard 3966
-* Email follows rfc standard 5322
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030101 US-03.01.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030102 US-03.01.02]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
-|}
-
-=== UC-03.02.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| Edit Account Contact Information
-|-
-| Goals
-|
-* User can edit their account's contact information
-|-
-| Participating Actors
-| User (Patient or Care Provider)
-|-
-| Triggers
-| User clicks <code>edit contact information button</code>
-|-
-| Pre-Condition
-|
-* User is logged in
-|-
-| Post-Condition
-| User account's contact information is edited and saved
-|-
-| Basic Flow
-|
-TODO
-# User clicks <code>edit contact information button</code>
-# System redirects to the <code>edit contact information page</code>
-# User enters edits to their account's contact information
-# User clicks <code>save contact information button</code>
-# System validates user account's contact information edits
-# System updates the account's contact information on local and remote
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-| TODO
-Edited email is invalid
-* System notifies the user that the edited email is invalid
-Edited phone number is invalid
-* System notifies the user to that the edited phone number is invalid
-User doesn’t enter required information
-* System prompts user to enter required information
-|-
-| Qualities
-| TODO
-* Phone number follows rfc standard 3966
-* Email follows rfc standard 5322
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030201 US-03.02.01]
-|}
-
-=== UC-03.03.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| View Username or Account Contact Information
-|-
-| Goals
-| Whenever a username is shown, it is possible to obtain the username's corresponding contact information.
-|-
-| Participating Actors
-| User (Patient or Care Provider)
-|-
-| Triggers
-| User clicks on a username
-|-
-| Pre-Condition
-| User is logged in
-|-
-| Post-Condition
-| The contact information of a username is displayed
-|-
-| Basic Flow
-| 
-# System is instructed to display a username's contact information
-# System queries local and remote for the contact information on the specified username
-# System displays username's contact information
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System only queries local for the contact information on the specified username
-No contact information is found for the specified username
-* System prompts user that no contact information was found
-|-
-| Qualities
-| TODO
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030301 US-03.03.01]
-|}
-
 === UC-01.01.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
@@ -571,6 +401,176 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
+|}
+
+=== UC-03.01.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Create Account
+|-
+| Goals
+|
+* User can create a new account
+* Option to create a Care Provider or a Patient account
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>create account button</code>
+|-
+| Pre-Condition
+|
+* User does not have an account yet
+* User is logged out
+|-
+| Post-Condition
+| User account is created
+|-
+| Basic Flow
+|
+# User clicks <code>create account button</code>
+# System redirects to account creation form
+# User enters their username, password, email, phone number, and user type (Care Provider or Patient)
+# System validates user account creation form choices
+# System creates account and updates remote
+# System redirects to account creation success screen
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+User is offline
+* System prompts the user to become online before creating an account
+Username provided is invalid
+* System prompts the user to enter a valid username
+Username is already taken
+* System prompts the user to enter a different valid username
+Password provided is invalid
+* System prompts the user to enter a valid password
+Email provided is invalid
+* System prompts the user to enter a valid email
+Email provided is already taken
+* System prompts the user to enter a different  valid email
+Phone number is invalid
+* System prompts the user to phone number again
+|-
+| Qualities
+|
+TODO
+* Maximum length of username is 25 characters
+* Maximum length of password is 25 characters
+* Phone number follows rfc standard 3966
+* Email follows rfc standard 5322
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030101 US-03.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030102 US-03.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
+|}
+
+=== UC-03.02.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Edit Account Contact Information
+|-
+| Goals
+|
+* User can edit their account's contact information
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| User clicks <code>edit contact information button</code>
+|-
+| Pre-Condition
+|
+* User is logged in
+|-
+| Post-Condition
+| User account's contact information is edited and saved
+|-
+| Basic Flow
+|
+TODO
+# User clicks <code>edit contact information button</code>
+# System redirects to the <code>edit contact information page</code>
+# User enters edits to their account's contact information
+# User clicks <code>save contact information button</code>
+# System validates user account's contact information edits
+# System updates the account's contact information on local and remote
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+| TODO
+Edited email is invalid
+* System notifies the user that the edited email is invalid
+Edited phone number is invalid
+* System notifies the user to that the edited phone number is invalid
+User doesn’t enter required information
+* System prompts user to enter required information
+|-
+| Qualities
+| TODO
+* Phone number follows rfc standard 3966
+* Email follows rfc standard 5322
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030201 US-03.02.01]
+|}
+
+=== UC-03.03.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| View Username or Account Contact Information
+|-
+| Goals
+| Whenever a username is shown, it is possible to obtain the username's corresponding contact information.
+|-
+| Participating Actors
+| User (Patient or Care Provider)
+|-
+| Triggers
+| User clicks on a username
+|-
+| Pre-Condition
+| User is logged in
+|-
+| Post-Condition
+| The contact information of a username is displayed
+|-
+| Basic Flow
+|
+# System is instructed to display a username's contact information
+# System queries local and remote for the contact information on the specified username
+# System displays username's contact information
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+|
+User is offline
+* System only queries local for the contact information on the specified username
+No contact information is found for the specified username
+* System prompts user that no contact information was found
+|-
+| Qualities
+| TODO
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030301 US-03.03.01]
 |}
 
 === UC-06.01.01 ===
