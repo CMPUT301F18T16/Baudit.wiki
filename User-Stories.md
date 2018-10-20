@@ -1,10 +1,6 @@
 # User Stories 
 The list of requirements specification user story items is noted below:
 
-**TODO format this**
-
-**TODO sort by project part order**
-
 ## Project Part 4
 
 ### **Task Basics**
