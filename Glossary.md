@@ -48,10 +48,8 @@ Any of several types of skin tumors characterized by the malignant growth of mel
 ### Premalignant tumor
 A tumor that appears to be developing properties of cancer.
 
-### References Used for Medical Terms: 
-dictionary.com https://www.dictionary.com/
-
-MedicalNewsToday https://www.medicalnewstoday.com/articles/249141.php
+### References 
+Please look at our [Information Sources Page]()
 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
