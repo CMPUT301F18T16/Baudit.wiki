@@ -2,6 +2,7 @@
 The list of requirements specification use case items is noted below:
 
 == Project Part 4 ==
+The below use cases will be implemented within Project Part 4.
 
 === UC-01.01.01 ===
 {| class="wikitable" style="width: 85%;"
@@ -773,6 +774,7 @@ User is offline
 |}
 
 == Project Part 5 ==
+The below use cases will be implemented within Project Part 5.
 
 === UC-03.03.01 ===
 {| class="wikitable" style="width: 85%;"
