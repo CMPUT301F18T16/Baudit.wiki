@@ -3,7 +3,7 @@ The list of requirements specification use case items is noted below:
 
 == Project Part 4 ==
 
-=== UC 01.01.01 ===
+=== UC-01.01.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -67,7 +67,7 @@ Phone number is invalid
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
 |}
 
-=== UC 01.01.02 ===
+=== UC-01.01.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -122,7 +122,7 @@ User enters invalid login
 |
 |}
 
-=== UC 01.01.03 ===
+=== UC-01.01.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -170,7 +170,7 @@ User is offline
 |
 |}
 
-=== UC 01.01.04 ===
+=== UC-01.01.04 ===
 {| class="wikitable"
 |-
 | Name
@@ -218,7 +218,7 @@ TODO
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030201 US-03.02.01]
 |}
 
-=== UC 01.02.01 ===
+=== UC-01.02.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -275,7 +275,7 @@ Invalid description was entered
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC 01.02.02 ===
+=== UC-01.02.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -335,7 +335,7 @@ User enters too many characters for title
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC 01.02.03 ===
+=== UC-01.02.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -384,7 +384,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC 01.03.01 ===
+=== UC-01.03.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -444,7 +444,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC 01.03.02 ===
+=== UC-01.03.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -506,7 +506,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC 01.04.01 ===
+=== UC-01.04.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -555,7 +555,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC 01.05.01 ===
+=== UC-01.05.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -606,7 +606,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 |}
 
-=== UC 01.02.04 ===
+=== UC-01.02.04 ===
 {| class="wikitable"
 |-
 | Name
@@ -655,7 +655,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC 01.03.03 ===
+=== UC-01.03.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -700,7 +700,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020101 US-02.01.01]
 |}
 
-=== UC 01.04.02 ===
+=== UC-01.04.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -745,7 +745,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
-=== UC 01.04.03 ===
+=== UC-01.04.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -790,7 +790,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-060101 US-06.01.01]
 |}
 
-=== UC 01.01.05 ===
+=== UC-01.01.05 ===
 {| class="wikitable"
 |-
 | Name
@@ -837,7 +837,7 @@ No contact information is found for the specified username
 
 == Project Part 5 ==
 
-=== UC 01.05.01 ===
+=== UC-01.05.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -891,7 +891,7 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 Below is a template for a use case item to be added within this document:
 
 <pre>
-=== UC XX.XX.XX ===
+=== UC-XX.XX.XX ===
 {| class="wikitable"
 |-
 | Name
