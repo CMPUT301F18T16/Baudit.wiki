@@ -18,3 +18,4 @@ Table of Contents
 * [Readme](https://github.com/CMPUT301F18T16/Baudit/blob/master/README.md)
 * [Baudit JavaDoc](https://cmput301f18t16.github.io/Baudit/)
 * [Contributing Guidelines](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md)
+* [Contributors](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md)
