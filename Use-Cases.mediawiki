@@ -4,7 +4,7 @@ The list of requirements specification use case items is noted below:
 
 == Project Part 4 ==
 
-===  UC 01.01.01 ===
+=== UC 01.01.01 ===
 TODO update
 {| class="wikitable"
 |-
@@ -66,7 +66,7 @@ Phone number is invalid
 |
 |}
 
-===  UC 01.01.02 ===
+=== UC 01.01.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -121,7 +121,7 @@ User enters invalid login
 |
 |}
 
-===  UC 01.01.03 ===
+=== UC 01.01.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -169,7 +169,7 @@ User is offline
 |
 |}
 
-===  UC TODO ===
+=== UC 01.01.04 ===
 {| class="wikitable"
 |-
 | Name
@@ -215,9 +215,7 @@ TODO
 |
 |}
 
-----
-
-===  UC 01.01.04 ===
+=== UC 01.02.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -273,9 +271,7 @@ Invalid description was entered
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010103 US-01.01.03]
 |}
 
-----
-
-===  Use Case #4 ===
+=== UC 01.02.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -334,9 +330,7 @@ User enters too many characters for title
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010301 US-01.03.01]
 |}
 
-----
-
-===  Use Case #4 TODO ===
+=== UC 01.02.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -384,9 +378,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010401 US-01.04.01]
 |}
 
-----
-
-===  Use Case #5 ===
+=== UC 01.03.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -436,9 +428,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010501 US-01.05.01]
 |}
 
-----
-
-===  Use Case #6 ===
+=== UC 01.03.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -490,8 +480,7 @@ User is offline
 |
 |}
 
-----
-===  Use Case #TODO ===
+=== UC 01.04.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -539,9 +528,7 @@ User is offline
 |
 |}
 
-----
-
-===  Use Case #TODO ===
+=== UC 01.05.01 ===
 {| class="wikitable"
 |-
 | Name
@@ -589,11 +576,9 @@ User is offline
 |-
 | Related Artifacts
 |
-
 |}
 
-
-===  Use Case #7 ===
+=== UC 01.02.04 ===
 {| class="wikitable"
 |-
 | Name
@@ -641,9 +626,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010201 US-01.02.01]
 |}
 
-----
-
-===  Use Case #8 ===
+=== UC 01.03.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -687,9 +670,7 @@ User is offline
 |
 |}
 
-----
-
-===  Use Case #TODO ===
+=== UC 01.04.02 ===
 {| class="wikitable"
 |-
 | Name
@@ -733,9 +714,7 @@ User is offline
 |
 |}
 
-----
-
-===  Use Case #TODO ===
+=== UC 01.04.03 ===
 {| class="wikitable"
 |-
 | Name
@@ -779,9 +758,7 @@ User is offline
 |
 |}
 
-----
-
-===  Use Case #TODO ===
+=== UC 01.01.05 ===
 {| class="wikitable"
 |-
 | Name
@@ -827,7 +804,7 @@ No contact information is found for the specified username
 
 ----
 
-===  Use Case #TODO ===
+=== UC 01.05.01 ===
 {| class="wikitable"
 |-
 | Name
