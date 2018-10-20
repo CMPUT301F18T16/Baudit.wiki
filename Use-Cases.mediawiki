@@ -802,8 +802,6 @@ No contact information is found for the specified username
 |
 |}
 
-----
-
 === UC 01.05.01 ===
 {| class="wikitable"
 |-
@@ -848,8 +846,6 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 | Related Artifacts
 |
 |}
-
-----
 
 = Document Info =
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
