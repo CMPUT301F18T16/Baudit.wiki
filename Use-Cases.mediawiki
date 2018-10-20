@@ -67,109 +67,6 @@ Phone number is invalid
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
 |}
 
-=== UC-01.01.02 ===
-{| class="wikitable"
-|-
-| Name
-| Login Into Account
-|-
-| Goals
-| 
-* User can login into their account 
-* Logged in user obtains access their private data
-* Login maintains security for both the system and the user
-|-
-| Participating Actors
-| User(Patient or Care Provider)
-|-
-| Triggers
-| User clicks the <code>login button</code>
-|-
-| Pre-Condition
-| 
-* User has a account
-* User is not logged in
-|-
-| Post-Condition
-| User is logged in
-|-
-| Basic Flow
-| 
-TODO
-# User clicks the <code>login button</code>
-# System presents the log-in screen
-# User enters username and password (login)
-# System validates login via remote authentication server
-# System stores a offline authentication token to on local
-# System redirects to home screen
-|-
-| Alternate Flow
-| TODO
-|-
-| Exceptions
-| 
-User is offline
-* System validates if the user has a offline authentication token on local
-* System validates login via offline authentication token
-User enters invalid login
-* System rejects login attempt
-* System prompts user that a invalid username or password was entered
-|-
-| Qualities
-| n/a
-|-
-| Related Artifacts
-|
-|}
-
-=== UC-01.01.03 ===
-{| class="wikitable"
-|-
-| Name
-| Logout of Account
-|-
-| Goals
-| 
-* User can logout from their account 
-* Logged out user revokes their access from their private data
-* Logout maintains security for both the system and the user
-|-
-| Participating Actors
-| User(Patient or Care Provider)
-|-
-| Triggers
-| User clicks the <code>logout button</code>
-|-
-| Pre-Condition
-| 
-* User has a account
-* User is logged in
-|-
-| Post-Condition
-| User is logged out (not logged in)
-|-
-| Basic Flow
-| 
-# User clicks the <code>logout button</code>
-# System de-authenticates the user from both the local and remote system
-# System invalidates any offline authentication token(s) on local
-# System presents the log-in screen
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-User is offline
-* System logs the user out and de-authenticates them from only the local
-|-
-| Qualities
-| n/a
-|-
-| Related Artifacts
-|
-|}
-
 === UC-01.01.04 ===
 {| class="wikitable"
 |-
@@ -882,6 +779,109 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
+|}
+
+=== UC-01.01.02 ===
+{| class="wikitable"
+|-
+| Name
+| Login Into Account
+|-
+| Goals
+| 
+* User can login into their account 
+* Logged in user obtains access their private data
+* Login maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>login button</code>
+|-
+| Pre-Condition
+| 
+* User has a account
+* User is not logged in
+|-
+| Post-Condition
+| User is logged in
+|-
+| Basic Flow
+| 
+TODO
+# User clicks the <code>login button</code>
+# System presents the log-in screen
+# User enters username and password (login)
+# System validates login via remote authentication server
+# System stores a offline authentication token to on local
+# System redirects to home screen
+|-
+| Alternate Flow
+| TODO
+|-
+| Exceptions
+| 
+User is offline
+* System validates if the user has a offline authentication token on local
+* System validates login via offline authentication token
+User enters invalid login
+* System rejects login attempt
+* System prompts user that a invalid username or password was entered
+|-
+| Qualities
+| n/a
+|-
+| Related Artifacts
+|
+|}
+
+=== UC-01.01.03 ===
+{| class="wikitable"
+|-
+| Name
+| Logout of Account
+|-
+| Goals
+| 
+* User can logout from their account 
+* Logged out user revokes their access from their private data
+* Logout maintains security for both the system and the user
+|-
+| Participating Actors
+| User(Patient or Care Provider)
+|-
+| Triggers
+| User clicks the <code>logout button</code>
+|-
+| Pre-Condition
+| 
+* User has a account
+* User is logged in
+|-
+| Post-Condition
+| User is logged out (not logged in)
+|-
+| Basic Flow
+| 
+# User clicks the <code>logout button</code>
+# System de-authenticates the user from both the local and remote system
+# System invalidates any offline authentication token(s) on local
+# System presents the log-in screen
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+User is offline
+* System logs the user out and de-authenticates them from only the local
+|-
+| Qualities
+| n/a
+|-
+| Related Artifacts
+|
 |}
 
 = Document Info =
