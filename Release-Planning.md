@@ -1,3 +1,5 @@
+Documentation noting the release status and strategy for Baudit. 
+
 # Project Management Strategy
 For an effective overview of requirements, issues, and needs for the development of Baudit please see our [Projects Page](https://github.com/CMPUT301F18T16/Baudit/projects) and [Issues Page](https://github.com/CMPUT301F18T16/Baudit/issues).
 
