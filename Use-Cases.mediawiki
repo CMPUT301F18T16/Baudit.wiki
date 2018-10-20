@@ -1,6 +1,5 @@
 = Use Cases =
 The list of requirements specification use case items is noted below:
-== Project Part 5 ==
 
 == Project Part 4 ==
 
@@ -64,6 +63,9 @@ Phone number is invalid
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030101 US-03.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030102 US-03.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
 |}
 
 === UC 01.01.02 ===
@@ -213,6 +215,8 @@ TODO
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030103 US-03.01.03]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030201 US-03.02.01]
 |}
 
 === UC 01.02.01 ===
@@ -426,6 +430,13 @@ User is offline
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010501 US-01.05.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.04.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.05.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.06.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.08.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
 |}
 
 === UC 01.03.02 ===
@@ -478,6 +489,13 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.04.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.05.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.06.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.08.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
 |}
 
 === UC 01.04.01 ===
@@ -526,6 +544,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
 === UC 01.05.01 ===
@@ -576,6 +595,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 |}
 
 === UC 01.02.04 ===
@@ -624,6 +644,7 @@ User is offline
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010201 US-01.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
 === UC 01.03.03 ===
@@ -668,6 +689,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020101 US-02.01.01]
 |}
 
 === UC 01.04.02 ===
@@ -712,6 +734,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
 |}
 
 === UC 01.04.03 ===
@@ -756,6 +779,7 @@ User is offline
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-060101 US-06.01.01]
 |}
 
 === UC 01.01.05 ===
@@ -800,7 +824,10 @@ No contact information is found for the specified username
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-030301 US-03.03.01]
 |}
+
+== Project Part 5 ==
 
 === UC 01.05.01 ===
 {| class="wikitable"
@@ -845,6 +872,8 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |-
 | Related Artifacts
 |
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
 |}
 
 = Document Info =
