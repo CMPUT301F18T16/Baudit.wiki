@@ -11,7 +11,7 @@ The only deadline/timeline definitions for Baudit are on the Projects level. Thu
 Projects are considered complete when all issues assigned to project are considered completed or differed to another project.
 
 # Project Part 3 Requirements
-Project Part 3 has a deadline of **2018-10-02**.
+Project Part 3 has a deadline of **2018-11-02**.
 
 Project Part 3 encompasses technical specification design and drafting. 
 
