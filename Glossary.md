@@ -1,4 +1,4 @@
-A definition list of technical and non-technical terms used within Baudit is noted below:
+A Glossary of technical and non-technical terms used within Baudit is noted below:
 
 ## Application Terminology
 Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
@@ -49,7 +49,7 @@ Any of several types of skin tumors characterized by the malignant growth of mel
 A tumor that appears to be developing properties of cancer.
 
 ### References 
-Please look at our [Information Sources Page]()
+Please look at Baudit's [Information Sources](https://github.com/CMPUT301F18T16/Baudit/wiki/Information-Sources).
 
 ## Technical Terminology
 Definitions within that have a direct technical nature and are independent of the Baudit application and it's specification are listed below:
