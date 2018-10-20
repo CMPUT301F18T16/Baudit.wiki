@@ -1,4 +1,5 @@
 ## Open Source License
+Baudit's license can be viewed at:
 * [MIT License](https://github.com/CMPUT301F18T16/Baudit/blob/master/LICENSE)
 
 ## Internal Project Sources
