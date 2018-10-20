@@ -1,4 +1,4 @@
-The list of requirements specification user story items is noted below.
+User story items for Baudit are noted below:
 
 ## Project Part 4
 The below user stories will be implemented within Project Part 4.
