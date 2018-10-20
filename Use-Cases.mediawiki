@@ -4,7 +4,6 @@ The list of requirements specification use case items is noted below:
 == Project Part 4 ==
 
 === UC 01.01.01 ===
-TODO update
 {| class="wikitable"
 |-
 | Name
@@ -273,6 +272,7 @@ Invalid description was entered
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010101 US-01.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010102 US-01.01.02]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010103 US-01.01.03]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
 === UC 01.02.02 ===
@@ -332,6 +332,7 @@ User enters too many characters for title
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010301 US-01.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
 === UC 01.02.03 ===
@@ -380,6 +381,7 @@ User is offline
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010401 US-01.04.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
 === UC 01.03.01 ===
@@ -437,6 +439,9 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.06.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.08.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
 === UC 01.03.02 ===
@@ -496,6 +501,9 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.06.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.08.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
 === UC 01.04.01 ===
