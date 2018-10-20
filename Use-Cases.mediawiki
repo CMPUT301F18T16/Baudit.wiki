@@ -73,7 +73,7 @@ TODO
 |}
 
 === UC-03.02.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Edit Account Contact Information
@@ -129,7 +129,7 @@ User doesn’t enter required information
 |}
 
 === UC-03.03.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | View Username or Account Contact Information
@@ -174,7 +174,7 @@ No contact information is found for the specified username
 |}
 
 === UC-01.01.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Add Medical Problem
@@ -231,7 +231,7 @@ Invalid description was entered
 |}
 
 === UC-01.02.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | List Account's Medical Problems
@@ -283,7 +283,7 @@ Empty Medical Problems List
 |}
 
 === UC-01.03.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Edit Medical Problem
@@ -343,7 +343,7 @@ User enters too many characters for title
 |}
 
 === UC-01.04.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Delete Medical Problem
@@ -393,7 +393,7 @@ User is offline
 
 
 === UC-02.01.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | List Medical Problem's Records
@@ -439,7 +439,7 @@ User is offline
 |}
 
 === UC-02.02.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Add Record to Medical Problem
@@ -506,7 +506,7 @@ User is offline
 |}
 
 === UC-02.03.01 TODO ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Edit Record of Medical Problem
@@ -574,7 +574,7 @@ User is offline
 |}
 
 === UC-07.01.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Assign Patient to Care Provider
@@ -624,7 +624,7 @@ Patient’s listed in alphabetic order
 |}
 
 === UC-07.03.01 TODO ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Add Comment Record to Medical Problem
@@ -679,7 +679,7 @@ User is offline
 |}
 
 === UC-06.01.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | List Patients assigned to Care Providers 
@@ -725,7 +725,7 @@ User is offline
 |}
 
 === UC-07.02.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | List Patients
@@ -773,7 +773,7 @@ User is offline
 == Project Part 5 ==
 
 === UC-04.01.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Search for Problem or Record
@@ -821,7 +821,7 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |}
 
 === UC-03.03.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Login Into Account
@@ -876,7 +876,7 @@ User enters invalid login
 |}
 
 === UC-03.04.01 ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | Logout of Account
@@ -931,7 +931,7 @@ Below is a template for a use case item to be added within this document:
 
 <pre>
 === UC-XX.XX.XX ===
-{| class="wikitable"
+{| class="wikitable" style="width: 85%;"
 |-
 | Name
 | 
