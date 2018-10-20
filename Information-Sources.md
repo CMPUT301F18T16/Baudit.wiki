@@ -1,3 +1,5 @@
+General information sources, documents, and references used in the development of Baudit are listed here.
+
 # Open Source License
 Baudit's license can be viewed at:
 * [MIT License](https://github.com/CMPUT301F18T16/Baudit/blob/master/LICENSE)
