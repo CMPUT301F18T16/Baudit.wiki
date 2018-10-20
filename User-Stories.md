@@ -1,4 +1,3 @@
-# User Stories 
 The list of requirements specification user story items is noted below:
 
 ## Project Part 4
