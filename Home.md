@@ -1,4 +1,4 @@
-Welcome to the Baudit wiki!
+Welcome to the Baudit Wiki!
 
 Listed below is an index of internal GitHub Wiki pages and repository files that are related to Baudit!
 
