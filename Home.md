@@ -17,5 +17,6 @@ Table of Contents
 ### Non-Wiki Pages
 * [Readme](https://github.com/CMPUT301F18T16/Baudit/blob/master/README.md)
 * [Baudit JavaDoc](https://cmput301f18t16.github.io/Baudit/)
+* [Code of Conduct](https://github.com/CMPUT301F18T16/Baudit/blob/master/CODE_OF_CONDUCT.md)
 * [Contributing Guidelines](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md)
 * [Contributors](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md)
