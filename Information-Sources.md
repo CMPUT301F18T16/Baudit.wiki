@@ -8,7 +8,6 @@ Links to Baudit's own information or project specifications are listed below:
 ## External Project Sources
 Links to external projects or information used to develop Baudit are listed below:
 * [Android developers documentation](https://developer.android.com/docs/)
-* [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin)
 
 ## Useful Informational References
 Links to informational references on notable skin issues that can be tracked with Baudit are listed below:
