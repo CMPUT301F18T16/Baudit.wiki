@@ -1,4 +1,4 @@
-A Glossary of technical and non-technical terms used within Baudit is noted below:
+Glossary of technical and non-technical terms used within Baudit is noted below:
 
 # Application Terminology
 Definitions that are within the scope and usage of the Baudit application and it's specification are listed below:
