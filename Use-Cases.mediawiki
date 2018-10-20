@@ -854,7 +854,7 @@ This document uses MediaWiki tables. Documents on the formatting of such markup 
 Below is a template for a use case item to be added within this document:
 
 <pre>
-===  Use Case Title ===
+=== UC XX.XX.XX ===
 {| class="wikitable"
 |-
 | Name
@@ -889,6 +889,6 @@ Below is a template for a use case item to be added within this document:
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-EXAMPLE US-EXAMPLE]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-XXXXXX US-XX.XX.XX]
 |}
 </pre>
