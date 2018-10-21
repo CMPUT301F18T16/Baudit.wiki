@@ -253,7 +253,7 @@ TODO
 # System displays the list of Medical Problem's Records related to a Medical Problem
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 | 
@@ -261,7 +261,7 @@ User is offline
 * System obtains the list of Medical Problem's Records related to a Medical Problem from only local
 |-
 | Qualities
-| TODO
+| 
 * Medical Problem’s Record’s listed in ascending order by date
 |-
 | Related Artifacts
@@ -297,8 +297,9 @@ TODO
 # System shows <code>add record button</code> option
 # User clicks on <code>add record button</code>
 # System redirects to the <code>add record page</code>
-# User enters: TODO comment and/or photo(s)
+# User enters any of the following: geolocation, body location, title, comment, photo
 # System validates user's Medical Problem Record addition
+# Time stamp is added on the the validated record
 # System adds the Medical Problem Record on local and remote
 # User is brought back to the main medical problem with new record added to the medical problem 
 |-
@@ -306,7 +307,7 @@ TODO
 | n/a
 |-
 | Exceptions
-| TODO
+| 
 Invalid photo was entered
 * System notifies user that photo is invalid
 Invalid comment was entered
@@ -316,7 +317,8 @@ User is offline
 * System adds the Medical Problem Record on remote when possible
 |-
 | Qualities
-| TODO
+| 
+* User can leave the optional inputs blank
 * Maximum length of comment is 300 characters
 * Photo is under 65536 bytes in size
 * Timestamp is created and saved to record
@@ -402,6 +404,57 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
+|}
+
+=== UC-02.04.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Photo Record Slide Show
+|-
+| Goals
+| User views photo records of a problem in slide show mode
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| Patient clicks the problems slide show mode button
+|-
+| Pre-Condition
+| Problem Exists
+|-
+| Post-Condition
+| Record Photos are displayed in slide show mode
+|-
+| Basic Flow
+|
+# User presses slide show mode button
+# Slide show mode starts on 1st photo recorded
+# User Moves through slide show
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+* No Photos
+Clicking Slow show button alerts user their are no photos available for a slide show
+|-
+| Qualities
+| User is capable of clicking forward & backwards
+| Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
+| Slide show is maxed at 10 photos
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.06.01 US-02.06.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.10.01 US-02.10.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.01 US-09.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.02 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.02.01 US-09.02.01]
 |}
 
 === UC-03.01.01 ===
@@ -510,7 +563,7 @@ TODO
 | n/a
 |-
 | Exceptions
-| TODO
+| 
 Edited email is invalid
 * System notifies the user that the edited email is invalid
 Edited phone number is invalid
@@ -519,7 +572,7 @@ User doesn’t enter required information
 * System prompts user to enter required information
 |-
 | Qualities
-| TODO
+| 
 * Phone number follows rfc standard 3966
 * Email follows rfc standard 5322
 |-
@@ -557,7 +610,7 @@ User doesn’t enter required information
 # System displays username's contact information
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 |
@@ -567,7 +620,7 @@ No contact information is found for the specified username
 * System prompts user that no contact information was found
 |-
 | Qualities
-| TODO
+| n/a
 |-
 | Related Artifacts
 |
@@ -925,6 +978,51 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
+|}
+
+=== UC-10.01.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Map of all records
+|-
+| Goals
+| Show map of all records
+|-
+| Participating Actors
+| user (Patient or Care Provider)
+|-
+| Triggers
+| User clicks the button, Map of Records on the user's home screen
+|-
+| Pre-Condition
+| User is logged in 
+|-
+| Post-Condition
+| Map That displays all records for patient
+|-
+| Basic Flow
+|
+# Click Button, Map of Records
+# System gets all locations
+# User is directed to the map Widget that displays existing records that have locations
+|-
+| Alternate Flow
+|
+# N/A
+|-
+| Exceptions 
+| Records that have no locations are not displayed
+|-
+| Qualities
+| Utilizes Map Widget
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.03.01 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-10.01.01 US-10.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-10.02.01 US-10.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-10.03.01 US-10.03.01]
 |}
 
 = Document Info =
