@@ -163,6 +163,8 @@ User enters too many characters for title
 |
 * Maximum length of description is at least 300 characters
 * Maximum length of problem title is at least 30 characters
+* Photo is under 65536 bytes in size
+* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -304,9 +306,9 @@ User is offline
 | Exceptions
 | 
 Invalid photo was entered
-* System notifies user that photo is invalid
+* System prompts user enter valid photo
 Invalid comment was entered
-* System notifies user that comment is invalid
+* System prompts user to enter valid comment
 User is offline
 * System adds the Medical Problem Record only on local
 * System adds the Medical Problem Record on remote when possible
@@ -317,6 +319,7 @@ User is offline
 * Maximum length of comment is 300 characters
 * Photo is under 65536 bytes in size
 * Timestamp is created and saved to record
+* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -363,7 +366,7 @@ User is offline
 # System shows <code>edit record button</code> option
 # User clicks on <code>edit record button</code>
 # System redirects to the <code>edit record page</code>
-# User enters, adds, or delete any of the following: title, comments, photo(s), geolocation, and or body location.
+# User enters, adds, or delete any of the following: title, comments, photo(s), geolocation and body location.
 # System validates user's Medical Problem Record edits
 # System updates the edited Medical Problem Record on local and remote
 # User is brought back to the medical problem with edited record updated to the medical problem 
@@ -374,11 +377,11 @@ User is offline
 | Exceptions
 | 
 Invalid photo was entered
-* System notifies user that photo is invalid
+* System prompts user enter valid photo
 Invalid comment edit
-* System notifies user that comment is invalid
+* System prompts user to enter valid comment
 Invalid title edit
-* System notifies user that title is invalid
+* System prompts user that title is invalid
 User is offline
 * System updates the edited Medical Problem Record only on local
 * System updates the edited Medical Problem Record on remote when possible
@@ -764,7 +767,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070201 US-07.02.01]
 |}
 
-=== UC-07.03.01 TODO ===
+=== UC-07.03.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
 | Name
@@ -793,18 +796,18 @@ TODO
 # System shows <code>add comment record button</code> option
 # User clicks on <code>add comment record button</code>
 # System redirects to the <code>add comment record page</code>
-# User enters: TODO
+# User enters: comment and optionally any of photo(s), geo-location, body location, title
 # System validates user's Medical Problem Comment Record
 # System adds Medical Problem Comment Record on local and remote
 # User is brought back to the main medical problem with new comment record added to the medical problem 
 |-
 | Alternate Flow
-| TODO
+| 
 |-
 | Exceptions
 | 
 Invalid comment was entered
-* System notifies user that comment is invalid
+* System prompts user to enter valid comment
 User is offline
 * System adds Medical Problem Comment Record only to local 
 * System adds Medical Problem Comment Record on remote when possible
@@ -813,6 +816,8 @@ User is offline
 | TODO
 * Maximum length of comment is 300 characters
 * Timestamp is created and saved to comment record
+* Photo is under 65536 bytes in size
+* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -823,6 +828,112 @@ User is offline
 
 == Project Part 5 ==
 The below use cases will be implemented within Project Part 5.
+
+=== UC-02.02.02 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Set Geo Location
+|-
+| Goals
+| User (Patient) specifies a geo location of a record
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| User clicks the ‘set location button’ in the ‘add record page’ or ‘edit record page’
+|-
+| Pre-Condition
+| User is editing or adding record
+|-
+| Post-Condition
+| Geo Location is added to a record
+|-
+| Basic Flow
+|
+# User clicks the ‘set location button’
+# System redirects to a map
+# User specifies Geo Location on the map
+# System replaces Geo Location to the Record on local and remote
+# User is brought back to 'add record page' or 'edit record page'
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+No Geo Location specified after clicking ‘save button’
+* System prompts user to specify Geo Location
+User is offline
+* System prompts the user to become online before saving geo location
+|-
+| Qualities
+|
+* Map Widget
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.03.02]
+|}
+
+=== UC-02.02.03 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Remind Patient to Add Photo
+|-
+| Goals
+| User (Patient) adds progress photo(s) to medical problem
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| User hasn’t taken a progress photo in a month from the last photo
+|-
+| Pre-Condition
+| 
+* Problem exists
+* Progress photo hasn’t been taken in a month from last photo
+|-
+| Post-Condition
+| Photo is added to problem
+|-
+| Basic Flow
+|
+# System notifies user to take new progress photo
+# User taps notification
+# System redirects to the ‘add photo record page’
+# User enters: photo(s) and optionally geo-location, body location, title or comment
+# System validates user’s Medical Problem Record addition
+# System adds the Medical Problem Record on local and remove
+# User is brought back to last activity
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+Invalid photo was entered
+* System prompts user to enter valid photo
+Invalid comment was entered
+* System prompts user to enter valid comment
+Invalid title was entered
+* System prompts user to enter valid title
+|-
+| Qualities
+|
+* Photo is over 65536 bytes in size
+* Maximum length of comment is 300 characters
+* Maximum length of title is 30 characters
+* Timestamp is created and saved to record
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
+|}
 
 === UC-03.03.01 ===
 {| class="wikitable" style="width: 85%;"
@@ -877,6 +988,57 @@ User enters invalid login
 | Related Artifacts
 |
 |}
+
+=== UC-02.03.02 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| View Geo Location
+|-
+| Goals
+| User (Patient or Care Provider) view’s map where geo location of record is shown
+Participating Actors: Patient or Care Provider
+|-
+| Participating Actors
+| Patient or Care Provider
+|-
+| Triggers
+| User taps and holds a medical problem record from the list of medical problem’s records
+and clicks the ‘view location button’
+|-
+| Pre-Condition
+| 
+* Problem exists
+* Record exists
+|-
+| Post-Condition
+| Geo location of record is viewed
+|-
+| Basic Flow
+|
+# User clicks the ‘view location button’
+# System gets location information
+# System redirects to a map with geo location shown
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+No Geo Location saved in record
+* System notifies the user there is no geo location on the record
+User is offline
+* System notifies the user to become online to view geo location
+| Qualities
+|
+* Map Widget with indicator of saved geo location
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.03.01 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.02 US-02.02.02]
+|}
+
 
 === UC-03.04.01 ===
 {| class="wikitable" style="width: 85%;"
@@ -975,6 +1137,48 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
+|}
+
+=== UC-05.01.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| View Body-Location
+|-
+| Goals
+| User (Patient) can view body-location of a photo
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|  User clicks the ‘view body location button’
+|-
+| Pre-Condition
+| User is viewing a photo
+|-
+| Post-Condition
+| Picture of a body with clear indicator of body-location of photo is shown
+|-
+| Basic Flow
+|
+# User clicks the ‘view body location button’
+# System gets body location information
+# System redirects to a picture of a body with clear indictor to body-location
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+No body-location specified
+* System notifies the user there is no body-location specified on the photo
+| Qualities
+|
+* Uses body cutout or use uploaded body location photo
+|-
+| Related Artifacts
+| n/a
 |}
 
 === UC-10.01.01 ===
