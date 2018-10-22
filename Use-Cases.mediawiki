@@ -88,7 +88,6 @@ Invalid description was entered
 |-
 | Basic Flow
 |
-TODO
 # System is instructed to display the list of Medical Problems related to a User
 # System obtains the list of Medical Problems related to the User from local and remote
 # System displays the list of Medical Problems related to the User
@@ -137,7 +136,6 @@ User (Patient) taps and holds a medical problem from their list of medical probl
 |-
 | Basic Flow
 |
-TODO
 # User taps and holds a medical problem
 # System shows <code>edit problem button</code>
 # User clicks the <code>edit problem button</code>
@@ -153,7 +151,6 @@ TODO
 |-
 | Exceptions
 |
-TODO
 User is offline
 * System updates the Medical Problem on local only
 * System updates the Medical Problem on remote when possible
@@ -247,7 +244,6 @@ User (Patient or Care Provider) requests the list Medical Problem's Records rela
 |-
 | Basic Flow
 | 
-TODO
 # System is instructed to display the list of Medical Problem's Records related to a Medical Problem
 # System obtains the list of the Medical Problem's Records related to a Medical Problem from local and remote
 # System displays the list of Medical Problem's Records related to a Medical Problem
@@ -292,7 +288,6 @@ User is offline
 |-
 | Basic Flow
 | 
-TODO
 # User taps and holds a medical problem
 # System shows <code>add record button</code> option
 # User clicks on <code>add record button</code>
@@ -338,7 +333,7 @@ User is offline
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-02.03.01 TODO ===
+=== UC-02.03.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
 | Name
@@ -364,12 +359,11 @@ User is offline
 |-
 | Basic Flow
 | 
-TODO
 # User taps and holds a medical problem record
 # System shows <code>edit record button</code> option
 # User clicks on <code>edit record button</code>
 # System redirects to the <code>edit record page</code>
-# User enters: TODO edits comment and/or add’s photo(s) and/or delete’s photo(s)
+# User enters, adds, or delete any of the following: title, comments, photo(s), geolocation, and or body location.
 # System validates user's Medical Problem Record edits
 # System updates the edited Medical Problem Record on local and remote
 # User is brought back to the medical problem with edited record updated to the medical problem 
@@ -378,17 +372,20 @@ TODO
 | n/a
 |-
 | Exceptions
-| TODO
+| 
 Invalid photo was entered
 * System notifies user that photo is invalid
 Invalid comment edit
 * System notifies user that comment is invalid
+Invalid title edit
+* System notifies user that title is invalid
 User is offline
 * System updates the edited Medical Problem Record only on local
 * System updates the edited Medical Problem Record on remote when possible
 |-
 | Qualities
-| TODO
+| 
+* Maximum length of task title is 30 characters
 * Maximum length of comment is 300 characters
 * Photo is under 65536 bytes in size
 |-
@@ -442,9 +439,9 @@ User is offline
 Clicking Slow show button alerts user their are no photos available for a slide show
 |-
 | Qualities
-| User is capable of clicking forward & backwards
-| Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
-| Slide show is maxed at 10 photos
+* User is capable of clicking forward & backwards
+* Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
+* Slide show is maxed at 10 photos
 |-
 | Related Artifacts
 |
@@ -513,7 +510,6 @@ Phone number is invalid
 |-
 | Qualities
 |
-TODO
 * Maximum length of username is 25 characters
 * Maximum length of password is 25 characters
 * Phone number follows rfc standard 3966
@@ -551,7 +547,6 @@ TODO
 |-
 | Basic Flow
 |
-TODO
 # User clicks <code>edit contact information button</code>
 # System redirects to the <code>edit contact information page</code>
 # User enters edits to their account's contact information
@@ -657,7 +652,7 @@ User (Care Provider) requests the list of assigned Patients
 # System displays the list of Patients assigned to the Care Provider
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 |
@@ -665,7 +660,7 @@ User is offline
 * System obtains the list of Patients assigned to the Care Provider from only local
 |-
 | Qualities
-| TODO
+| 
 * Patient’s listed in alphabetic order
 |-
 | Related Artifacts
@@ -715,8 +710,8 @@ User is offline
 * System adds Patient to list of Patients assigned to the Care Provider on remote when possible
 |-
 | Qualities
-| TODO
-Patient’s listed in alphabetic order
+| 
+* Patient’s listed in alphabetic order
 |-
 | Related Artifacts
 |
@@ -753,7 +748,7 @@ User (Care Provider) requests the list of Patients
 # System displays the list of Patients
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 |
@@ -849,7 +844,7 @@ The below use cases will be implemented within Project Part 5.
 |-
 | Pre-Condition
 |
-* User has a account
+* User has an account
 * User is not logged in
 |-
 | Post-Condition
@@ -857,7 +852,6 @@ The below use cases will be implemented within Project Part 5.
 |-
 | Basic Flow
 |
-TODO
 # User clicks the <code>login button</code>
 # System presents the log-in screen
 # User enters username and password (login)
@@ -866,7 +860,7 @@ TODO
 # System redirects to home screen
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 |
@@ -961,7 +955,7 @@ User is offline
 # System displays search results
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 | 
@@ -971,8 +965,11 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 * System prompts user that no Medical Problem or Medical Problem Record was found
 |-
 | Qualities
-| TODO
+| 
 * Search results are shown in a list
+* Search results can be displayed based on all keywords specified
+* Search results can be displayed based on particular geo-location specified
+* Serach results can be displayed based on particular body location specified
 |-
 | Related Artifacts
 |
