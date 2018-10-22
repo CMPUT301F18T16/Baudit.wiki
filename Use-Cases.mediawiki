@@ -405,57 +405,6 @@ User (Patient or Care Provider) requests the list Medical Problem's Records rela
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
-=== UC-02.04.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| Photo Record Slide Show
-|-
-| Goals
-| User views photo records of a problem in slide show mode
-|-
-| Participating Actors
-| Patient
-|-
-| Triggers
-| Patient clicks the problems slide show mode button
-|-
-| Pre-Condition
-| Problem Exists
-|-
-| Post-Condition
-| Record Photos are displayed in slide show mode
-|-
-| Basic Flow
-|
-# User presses slide show mode button
-# Slide show mode starts on 1st photo recorded
-# User Moves through slide show
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-2.1 No Photos
-* Clicking Slide show button alerts user their are no photos available for a slide show
-|-
-| Qualities
-|
-* User is capable of clicking forward & backwards
-* Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
-* Slide show is maxed at 10 photos
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.01.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.06.01 US-02.06.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.10.01 US-02.10.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.01 US-09.01.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.02 US-09.01.02]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.02.01 US-09.02.01]
-|}
 
 === UC-03.01.01 ===
 {| class="wikitable" style="width: 85%;"
@@ -975,6 +924,58 @@ and clicks the ‘view location button’
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-100201 US-10.02.01]
+|}
+
+=== UC-02.04.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Photo Record Slide Show
+|-
+| Goals
+| User views photo records of a problem in slide show mode
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+| Patient clicks the problems slide show mode button
+|-
+| Pre-Condition
+| Problem Exists
+|-
+| Post-Condition
+| Record Photos are displayed in slide show mode
+|-
+| Basic Flow
+|
+# User presses slide show mode button
+# Slide show mode starts on 1st photo recorded
+# User Moves through slide show
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+2.1 No Photos
+* Clicking Slide show button alerts user their are no photos available for a slide show
+|-
+| Qualities
+|
+* User is capable of clicking forward & backwards
+* Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
+* Slide show is maxed at 10 photos
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.06.01 US-02.06.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.10.01 US-02.10.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.01 US-09.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.01.02 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-09.02.01 US-09.02.01]
 |}
 
 === UC-03.03.01 ===
