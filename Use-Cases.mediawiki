@@ -92,7 +92,7 @@ The below use cases will be implemented within Project Part 4.
 # System displays the list of Medical Problems related to the User
 |-
 | Alternate Flow
-| TODO
+| n/a
 |-
 | Exceptions
 | 
