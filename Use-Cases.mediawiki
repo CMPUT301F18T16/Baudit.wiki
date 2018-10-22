@@ -870,8 +870,7 @@ The below use cases will be implemented within Project Part 5.
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.03.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.01.01 US-02.03.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-100101 US-10.01.01]
 |}
 
 === UC-02.02.03 ===
@@ -925,7 +924,7 @@ The below use cases will be implemented within Project Part 5.
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020901 US-02.09.01]
 |}
 
 === UC-02.03.02 ===
@@ -975,8 +974,7 @@ and clicks the ‘view location button’
 |-
 | Related Artifacts
 |
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.03.01 US-02.03.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.02 US-02.02.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-100201 US-10.02.01]
 |}
 
 === UC-03.03.01 ===
@@ -1172,7 +1170,8 @@ User enters invalid login
 * Uses body cutout or use uploaded body location photo
 |-
 | Related Artifacts
-| n/a
+| 
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110401 US-11.04.01]
 |}
 
 === UC-10.01.01 ===
