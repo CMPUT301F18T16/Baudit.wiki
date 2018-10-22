@@ -1029,6 +1029,7 @@ No Geo Location saved in record
 * System notifies the user there is no geo location on the record
 User is offline
 * System notifies the user to become online to view geo location
+|-
 | Qualities
 |
 * Map Widget with indicator of saved geo location
@@ -1173,6 +1174,7 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 No body-location specified
 * System notifies the user there is no body-location specified on the photo
+|-
 | Qualities
 |
 * Uses body cutout or use uploaded body location photo
