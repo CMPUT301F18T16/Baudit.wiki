@@ -108,7 +108,7 @@ The below use cases will be implemented within Project Part 4.
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-010201 US-01.02.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070101 US-07.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070102 US-07.01.02]
 |}
 
 === UC-01.03.01 ===
@@ -332,6 +332,7 @@ User (Patient or Care Provider) requests the list Medical Problem's Records rela
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-090301 US-09.03.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
@@ -402,6 +403,7 @@ User (Patient or Care Provider) requests the list Medical Problem's Records rela
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-02.09.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020201 US-09.01.02]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-090301 US-09.03.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-080101 US-08.01.01]
 |}
 
@@ -768,6 +770,7 @@ User (Care Provider) selects a medical problem from their list of problems and c
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020701 US-02.07.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020801 US-02.08.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070301 US-07.01.02]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-070301 US-07.03.01]
 |}
 
@@ -874,6 +877,7 @@ The below use cases will be implemented within Project Part 5.
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020901 US-02.09.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-090301 US-09.03.01]
 |}
 
 === UC-02.03.02 ===
@@ -1129,6 +1133,7 @@ User enters invalid login
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040101 US-04.01.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040301 US-04.03.01]
 |}
 
 === UC-11.01.01 ===
