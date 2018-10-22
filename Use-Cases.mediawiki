@@ -30,7 +30,7 @@ The below use cases will be implemented within Project Part 4.
 |
 # User clicks the <code>add problem button</code>
 # System redirects to the <code>add problem page</code>
-# User enters: Description Title 
+# User enters: Title and/or Description
 # System adds the newly defined Medical Problem added to the list Users list of Medical Problems on local and remote
 # User is brought back to the Medical Problem list
 |-
@@ -39,12 +39,11 @@ The below use cases will be implemented within Project Part 4.
 |-
 | Exceptions
 |
-TODO
-Title was not entered
+3.1 Title was not entered
 * System prompts user to enter a valid title
-Invalid title was entered
+3.2 Invalid title was entered
 * System prompts user to enter a valid title
-Invalid description was entered
+3.3 Invalid description was entered
 * System prompts user to enter a valid description 
 |-
 | Qualities
@@ -97,13 +96,13 @@ Invalid description was entered
 |-
 | Exceptions
 | 
-User is offline
+2.1 User is offline
 * System obtains the list of Medical Problems related to the User from only local
-Empty Medical Problems List
+3.1 Empty Medical Problems List
 * System notifies the user of no Medial Problems
 |-
 | Qualities
-| TODO
+|
 * Medical Problem’s listed in ascending order by date
 |-
 | Related Artifacts
@@ -140,7 +139,7 @@ User (Patient) taps and holds a medical problem from their list of medical probl
 # System shows <code>edit problem button</code>
 # User clicks the <code>edit problem button</code>
 # System redirects to the <code>edit problem page</code>
-# User changes: Description Title
+# User changes: Title and/or Description
 # System validates user's Medical Problem edits
 # System updates the Medical Problem on local and remote
 # System takes user back to list of problems page
@@ -151,20 +150,18 @@ User (Patient) taps and holds a medical problem from their list of medical probl
 |-
 | Exceptions
 |
-User is offline
+5.1 User enters a blank title
+* System prompts user to enter valid title
+5.2 User enters too many characters for title
+* System prompts user to enter valid title
+7.1 User is offline
 * System updates the Medical Problem on local only
 * System updates the Medical Problem on remote when possible
-User enters a blank title
-* System prompts user to enter valid title
-User enters too many characters for title
-* System prompts user to enter valid title
 |-
 | Qualities
 |
 * Maximum length of description is at least 300 characters
 * Maximum length of problem title is at least 30 characters
-* Photo is under 65536 bytes in size
-* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -208,7 +205,7 @@ User enters too many characters for title
 |-
 | Exceptions
 | 
-User is offline
+4.1 User is offline
 * System deletes Medical Problem on only local 
 * System deletes Medical Problem on remote when possible
 |-
@@ -255,7 +252,7 @@ User (Patient or Care Provider) requests the list Medical Problem's Records rela
 |-
 | Exceptions
 | 
-User is offline
+2.1 User is offline
 * System obtains the list of Medical Problem's Records related to a Medical Problem from only local
 |-
 | Qualities
@@ -305,11 +302,13 @@ User is offline
 |-
 | Exceptions
 | 
-Invalid photo was entered
+5.1 Invalid photo was entered
 * System prompts user enter valid photo
-Invalid comment was entered
+5.2 Invalid comment was entered
 * System prompts user to enter valid comment
-User is offline
+5.3 Invalid title was entered
+* System prompts user to enter valid title
+8.1 User is offline
 * System adds the Medical Problem Record only on local
 * System adds the Medical Problem Record on remote when possible
 |-
@@ -317,9 +316,9 @@ User is offline
 | 
 * User can leave the optional inputs blank
 * Maximum length of comment is 300 characters
+* Maximum length of title is 30 characters
 * Photo is under 65536 bytes in size
 * Timestamp is created and saved to record
-* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -376,13 +375,13 @@ User is offline
 |-
 | Exceptions
 | 
-Invalid photo was entered
+5.1 Invalid photo was entered
 * System prompts user enter valid photo
-Invalid comment edit
+5.2 Invalid comment edit
 * System prompts user to enter valid comment
-Invalid title edit
+5.3 Invalid title edit
 * System prompts user that title is invalid
-User is offline
+7.1 User is offline
 * System updates the edited Medical Problem Record only on local
 * System updates the edited Medical Problem Record on remote when possible
 |-
@@ -438,10 +437,11 @@ User is offline
 |-
 | Exceptions
 |
-* No Photos
-Clicking Slow show button alerts user their are no photos available for a slide show
+2.1 No Photos
+* Clicking Slide show button alerts user their are no photos available for a slide show
 |-
 | Qualities
+|
 * User is capable of clicking forward & backwards
 * Slide show is ordered chronologically (from the 1st photo record added to the last photo recorded added)
 * Slide show is maxed at 10 photos
@@ -496,20 +496,20 @@ Clicking Slow show button alerts user their are no photos available for a slide 
 |-
 | Exceptions
 |
-User is offline
-* System prompts the user to become online before creating an account
-Username provided is invalid
+3.1 Username provided is invalid
 * System prompts the user to enter a valid username
-Username is already taken
+3.2 Username is already taken
 * System prompts the user to enter a different valid username
-Password provided is invalid
+3.3 Password provided is invalid
 * System prompts the user to enter a valid password
-Email provided is invalid
+3.4 Email provided is invalid
 * System prompts the user to enter a valid email
-Email provided is already taken
+3.5 Email provided is already taken
 * System prompts the user to enter a different  valid email
-Phone number is invalid
+3.6 Phone number is invalid
 * System prompts the user to phone number again
+5.1 User is offline
+* System prompts the user to become online before creating an account
 |-
 | Qualities
 |
@@ -562,11 +562,11 @@ Phone number is invalid
 |-
 | Exceptions
 | 
-Edited email is invalid
+3.1 Edited email is invalid
 * System notifies the user that the edited email is invalid
-Edited phone number is invalid
+3.2 Edited phone number is invalid
 * System notifies the user to that the edited phone number is invalid
-User doesn’t enter required information
+3.3 User doesn’t enter required information
 * System prompts user to enter required information
 |-
 | Qualities
@@ -612,9 +612,9 @@ User doesn’t enter required information
 |-
 | Exceptions
 |
-User is offline
+2.1 User is offline
 * System only queries local for the contact information on the specified username
-No contact information is found for the specified username
+2.2 No contact information is found for the specified username
 * System prompts user that no contact information was found
 |-
 | Qualities
@@ -659,7 +659,7 @@ User (Care Provider) requests the list of assigned Patients
 |-
 | Exceptions
 |
-User is offline
+2.1 User is offline
 * System obtains the list of Patients assigned to the Care Provider from only local
 |-
 | Qualities
@@ -697,7 +697,6 @@ User (Care Provider) taps and holds a Patient from their list of Patients and cl
 |-
 | Basic Flow
 |
-TODO
 # User taps and holds a Patient in the list of patients 
 # User clicks <code>assign patient to me button</code>
 # System adds Patient to list of Patients assigned to the Care Provider on local and remote
@@ -708,7 +707,7 @@ TODO
 |-
 | Exceptions
 | 
-User is offline
+3.1 User is offline
 * System adds Patient to list of Patients assigned to the Care Provider on only local 
 * System adds Patient to list of Patients assigned to the Care Provider on remote when possible
 |-
@@ -755,11 +754,11 @@ User (Care Provider) requests the list of Patients
 |-
 | Exceptions
 |
-User is offline
+2.1 User is offline
 * System obtains the list of Patients from only local
 |-
 | Qualities
-| TODO
+|
 * Patient’s listed in alphabetic order
 |-
 | Related Artifacts
@@ -791,12 +790,11 @@ User (Care Provider) selects a medical problem from their list of problems and c
 |-
 | Basic Flow
 | 
-TODO
 # User taps and holds a medical problem
 # System shows <code>add comment record button</code> option
 # User clicks on <code>add comment record button</code>
 # System redirects to the <code>add comment record page</code>
-# User enters: comment and optionally any of photo(s), geo-location, body location, title
+# User enters: comment
 # System validates user's Medical Problem Comment Record
 # System adds Medical Problem Comment Record on local and remote
 # User is brought back to the main medical problem with new comment record added to the medical problem 
@@ -806,18 +804,16 @@ TODO
 |-
 | Exceptions
 | 
-Invalid comment was entered
+5.1 Invalid comment was entered
 * System prompts user to enter valid comment
-User is offline
+7.1 User is offline
 * System adds Medical Problem Comment Record only to local 
 * System adds Medical Problem Comment Record on remote when possible
 |-
 | Qualities
-| TODO
+|
 * Maximum length of comment is 300 characters
 * Timestamp is created and saved to comment record
-* Photo is under 65536 bytes in size
-* Maximum length of title is 30 characters
 |-
 | Related Artifacts
 |
@@ -842,7 +838,7 @@ The below use cases will be implemented within Project Part 5.
 | Patient
 |-
 | Triggers
-| User clicks the ‘set location button’ in the ‘add record page’ or ‘edit record page’
+| User clicks the <code>set location button</code>
 |-
 | Pre-Condition
 | User is editing or adding record
@@ -852,20 +848,20 @@ The below use cases will be implemented within Project Part 5.
 |-
 | Basic Flow
 |
-# User clicks the ‘set location button’
+# User clicks the <code>set location button</code>
 # System redirects to a map
 # User specifies Geo Location on the map
 # System replaces Geo Location to the Record on local and remote
-# User is brought back to 'add record page' or 'edit record page'
+# User is brought back to previous activity
 |-
 | Alternate Flow
 | n/a
 |-
 | Exceptions
 |
-No Geo Location specified after clicking ‘save button’
+4.1 No Geo Location specified after clicking ‘save button’
 * System prompts user to specify Geo Location
-User is offline
+4.2 User is offline
 * System prompts the user to become online before saving geo location
 |-
 | Qualities
@@ -905,8 +901,8 @@ User is offline
 |
 # System notifies user to take new progress photo
 # User taps notification
-# System redirects to the ‘add photo record page’
-# User enters: photo(s) and optionally geo-location, body location, title or comment
+# System redirects to the add photo record page
+# User enters: photo(s)
 # System validates user’s Medical Problem Record addition
 # System adds the Medical Problem Record on local and remove
 # User is brought back to last activity
@@ -916,23 +912,71 @@ User is offline
 |-
 | Exceptions
 |
-Invalid photo was entered
+4.1 Invalid photo was entered
 * System prompts user to enter valid photo
-Invalid comment was entered
-* System prompts user to enter valid comment
-Invalid title was entered
-* System prompts user to enter valid title
+6.1 User is offline
+* System adds the Photo Record on local only
+* System adds the Photo Record on remote when possible
 |-
 | Qualities
 |
 * Photo is over 65536 bytes in size
-* Maximum length of comment is 300 characters
-* Maximum length of title is 30 characters
-* Timestamp is created and saved to record
+* Timestamp is created and saved to photo record
 |-
 | Related Artifacts
 |
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.01 US-02.02.01]
+|}
+
+=== UC-02.03.02 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| View Geo Location
+|-
+| Goals
+| User (Patient or Care Provider) view’s map where geo location of record is shown
+Participating Actors: Patient or Care Provider
+|-
+| Participating Actors
+| Patient or Care Provider
+|-
+| Triggers
+| User taps and holds a medical problem record from the list of medical problem’s records
+and clicks the ‘view location button’
+|-
+| Pre-Condition
+| 
+* Problem exists
+* Record exists
+|-
+| Post-Condition
+| Geo location of record is viewed
+|-
+| Basic Flow
+|
+# User clicks the ‘view location button’
+# System gets location information
+# System redirects to a map with geo location shown
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+2.1 No Geo Location saved in record
+* System notifies the user there is no geo location on the record
+2.2 User is offline
+* System notifies the user to become online to view geo location
+|-
+| Qualities
+|
+* Map Widget with indicator of saved geo location
+|-
+| Related Artifacts
+|
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.03.01 US-02.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.02 US-02.02.02]
 |}
 
 === UC-03.03.01 ===
@@ -989,58 +1033,6 @@ User enters invalid login
 |
 |}
 
-=== UC-02.03.02 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| View Geo Location
-|-
-| Goals
-| User (Patient or Care Provider) view’s map where geo location of record is shown
-Participating Actors: Patient or Care Provider
-|-
-| Participating Actors
-| Patient or Care Provider
-|-
-| Triggers
-| User taps and holds a medical problem record from the list of medical problem’s records
-and clicks the ‘view location button’
-|-
-| Pre-Condition
-| 
-* Problem exists
-* Record exists
-|-
-| Post-Condition
-| Geo location of record is viewed
-|-
-| Basic Flow
-|
-# User clicks the ‘view location button’
-# System gets location information
-# System redirects to a map with geo location shown
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-No Geo Location saved in record
-* System notifies the user there is no geo location on the record
-User is offline
-* System notifies the user to become online to view geo location
-|-
-| Qualities
-|
-* Map Widget with indicator of saved geo location
-|-
-| Related Artifacts
-|
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.03.01 US-02.03.01]
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-02.02.02 US-02.02.02]
-|}
-
-
 === UC-03.04.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
@@ -1079,7 +1071,7 @@ User is offline
 |-
 | Exceptions
 |
-User is offline
+2.1 User is offline
 * System logs the user out and de-authenticates them from only the local
 |-
 | Qualities
@@ -1122,9 +1114,9 @@ User is offline
 |-
 | Exceptions
 | 
-User is offline
+2.1 User is offline
 * System applies search query only on local 
-No Medical Problem(s) or Medical Problem Record(s) are found using the specified search
+3.1 No Medical Problem(s) or Medical Problem Record(s) are found using the specified search
 * System prompts user that no Medical Problem or Medical Problem Record was found
 |-
 | Qualities
@@ -1165,14 +1157,14 @@ No Medical Problem(s) or Medical Problem Record(s) are found using the specified
 |
 # User clicks the ‘view body location button’
 # System gets body location information
-# System redirects to a picture of a body with clear indictor to body-location
+# System redirects to a picture of a body with clear indicator to body-location
 |-
 | Alternate Flow
 | n/a
 |-
 | Exceptions
 |
-No body-location specified
+2.1 No body-location specified
 * System notifies the user there is no body-location specified on the photo
 |-
 | Qualities
@@ -1215,7 +1207,9 @@ No body-location specified
 # N/A
 |-
 | Exceptions 
-| Records that have no locations are not displayed
+| 
+3.1 Records have no locations 
+* No location is displayed
 |-
 | Qualities
 | Utilizes Map Widget
