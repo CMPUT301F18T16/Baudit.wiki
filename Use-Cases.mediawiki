@@ -1130,7 +1130,7 @@ User enters invalid login
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040201 US-04.02.01]
 |}
 
-=== UC-05.01.01 ===
+=== UC-11.01.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
 | Name
