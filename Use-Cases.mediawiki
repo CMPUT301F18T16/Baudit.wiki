@@ -1136,50 +1136,6 @@ User enters invalid login
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-040301 US-04.03.01]
 |}
 
-=== UC-11.01.01 ===
-{| class="wikitable" style="width: 85%;"
-|-
-| Name
-| View Body-Location
-|-
-| Goals
-| User (Patient) can view body-location of a photo
-|-
-| Participating Actors
-| Patient
-|-
-| Triggers
-|  User clicks the ‘view body location button’
-|-
-| Pre-Condition
-| User is viewing a photo
-|-
-| Post-Condition
-| Picture of a body with clear indicator of body-location of photo is shown
-|-
-| Basic Flow
-|
-# User clicks the ‘view body location button’
-# System gets body location information
-# System redirects to a picture of a body with clear indicator to body-location
-|-
-| Alternate Flow
-| n/a
-|-
-| Exceptions
-|
-2.1 No body-location specified
-* System notifies the user there is no body-location specified on the photo
-|-
-| Qualities
-|
-* Uses body cutout or use uploaded body location photo
-|-
-| Related Artifacts
-| 
-* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110401 US-11.04.01]
-|}
-
 === UC-10.01.01 ===
 {| class="wikitable" style="width: 85%;"
 |-
@@ -1226,6 +1182,51 @@ User enters invalid login
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-10.02.01 US-10.02.01]
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-10.03.01 US-10.03.01]
 |}
+
+=== UC-11.01.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| View Body-Location
+|-
+| Goals
+| User (Patient) can view body-location of a photo
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|  User clicks the ‘view body location button’
+|-
+| Pre-Condition
+| User is viewing a photo
+|-
+| Post-Condition
+| Picture of a body with clear indicator of body-location of photo is shown
+|-
+| Basic Flow
+|
+# User clicks the ‘view body location button’
+# System gets body location information
+# System redirects to a picture of a body with clear indicator to body-location
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+|
+2.1 No body-location specified
+* System notifies the user there is no body-location specified on the photo
+|-
+| Qualities
+|
+* Uses body cutout or use uploaded body location photo
+|-
+| Related Artifacts
+| 
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110401 US-11.04.01]
+|}
+
 
 = Document Info =
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
