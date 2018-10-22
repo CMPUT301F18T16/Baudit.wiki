@@ -58,12 +58,6 @@ As care provider, I want to add new comment records to a problem for my patients
 #### US-02.08.01
 As a patient, records have a timestamp.
 
-#### US-02.09.01
-As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
-
-#### US-02.10.01
-As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
-
 ### User Profile
 
 #### US-03.01.01
@@ -91,9 +85,6 @@ As a care provider, I want to view a list of patients I am assigned to.
 #### US-07.01.01
 As a care provider, I want to add patients that I am assigned to.
 
-#### US-07.02.01
-As a care provider, I want to want to browse my patients problems.
-
 #### US-07.03.01
 As a care provider, I want to add comment records to my patients’ problems
 
@@ -107,14 +98,29 @@ As a patient, I want the maximum number of photographs that can be attached to a
 
 **(added 2018-04-06)**
 
-#### US-09.02.01
-As a patient or care provider, I want to view any attached photograph for a record.
-
 #### US-09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 ## Project Part 5
 The below user stories will be implemented within Project Part 5.
+
+### Record Details
+
+#### US-02.09.01
+As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
+
+#### US-02.10.01
+As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+
+###Care Provider
+
+#### US-07.02.01
+As a care provider, I want to want to browse my patients problems.
+
+### Photographs
+
+#### US-09.02.01
+As a patient or care provider, I want to view any attached photograph for a record.
 
 ### Body-location
 
@@ -156,6 +162,5 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 
 #### US-08.01.01
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
-
 
 
