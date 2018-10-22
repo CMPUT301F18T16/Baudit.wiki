@@ -112,6 +112,17 @@ As a patient, I want some method of helping me take consistent photos, so that w
 #### US-02.10.01
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
 
+### Searching
+
+#### US-04.01.01
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+
+#### US-04.02.01
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+
+#### US-04.02.01
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+
 ### Care Provider
 
 #### US-07.02.01
@@ -147,20 +158,8 @@ As a patient or provider, I want to view any geo location for a record, on a map
 #### US-10.03.01
 As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
-### Searching
-
-#### US-04.01.01
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
-
-#### US-04.02.01
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
-
-#### US-04.02.01
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
-
 ### Offline Behaviour
 
 #### US-08.01.01
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
-
 
