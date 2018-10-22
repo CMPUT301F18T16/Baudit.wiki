@@ -128,10 +128,26 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 #### US-07.02.01
 As a care provider, I want to want to browse my patients problems.
 
+### Offline Behaviour
+
+#### US-08.01.01
+As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+
 ### Photographs
 
 #### US-09.02.01
 As a patient or care provider, I want to view any attached photograph for a record.
+
+### Geological Maps
+
+#### US-10.01.01
+As a patient, I want to specify a geo location on a map of a record.
+
+#### US-10.02.01
+As a patient or provider, I want to view any geo location for a record, on a map.
+
+#### US-10.03.01
+As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
 ### Body-location
 
@@ -147,19 +163,4 @@ As a patient, I should be able to have at least 2 body location pictures.
 #### US-11.04.01
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
-### Geological Maps
-
-#### US-10.01.01
-As a patient, I want to specify a geo location on a map of a record.
-
-#### US-10.02.01
-As a patient or provider, I want to view any geo location for a record, on a map.
-
-#### US-10.03.01
-As a patient or care provider, I want to see a map of all records for a patient (that have locations).
-
-### Offline Behaviour
-
-#### US-08.01.01
-As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
