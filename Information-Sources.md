@@ -10,6 +10,7 @@ Links to Baudit's own information or project specifications are listed below:
 
 # External Project References
 Links to external projects or information used to develop Baudit are listed below:
+* [VaporWave Color Palette] (https://www.color-hex.com/color-palette/10221)
 * [Android developers documentation](https://developer.android.com/docs/)
 
 # Informational References
