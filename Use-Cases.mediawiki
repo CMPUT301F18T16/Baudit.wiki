@@ -1227,6 +1227,55 @@ User enters invalid login
 * [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110401 US-11.04.01]
 |}
 
+=== UC-11.02.01 ===
+{| class="wikitable" style="width: 85%;"
+|-
+| Name
+| Indicate Photo Record to Body Location
+|-
+| Goals
+| User(patient) indicated photo to it's respective body locaiton
+|-
+| Participating Actors
+| Patient
+|-
+| Triggers
+|  When uploading a photo User optionally clicks body location button 
+|-
+| Pre-Condition
+| User uploads photo
+|-
+| Post-Condition
+| Patient Connects Photo to its body location
+|-
+| Basic Flow
+|
+# Patient Clicks respective body location button
+# Patient is directed to a set of body locations to select from
+# Patient selects and confirms the indicated photo record to its respective body location
+|-
+| Alternate Flow
+| n/a
+|-
+| Exceptions
+| n/a
+|-
+| Qualities
+|
+* Capable of indicating photo(s) to the front and back of the body
+* Body location are effectively a reference to a body-location photo & a point location on the photo
+* Capable of having two or more body location pictures
+* Max 10 Body location photos
+|-
+| Related Artifacts
+| 
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-020101 US-02.04.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110101 US-11.01.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110101 US-11.02.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110101 US-11.03.01]
+* [https://github.com/CMPUT301F18T16/Baudit/wiki/User-Stories#us-110101 US-11.04.01]
+|}
+
 
 = Document Info =
 This document uses MediaWiki tables. Documents on the formatting of such markup is located at: https://www.mediawiki.org/wiki/Help:Tables
