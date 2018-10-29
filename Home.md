@@ -2,6 +2,12 @@ Welcome to the Baudit Wiki!
 
 Listed below is an index of internal GitHub Wiki pages and other documents that are related to Baudit!
 
+# Development Members
+* Nathan Klapstein (nklapste@ualberta.ca)
+* TA - Shaiful Chowdhury (shaiful@ualberta.ca)
+
+Please also see our [Contributors Page](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md).
+
 # Table of Contents
 
 ## Wiki Pages
