@@ -7,6 +7,7 @@ Listed below is an index of internal GitHub Wiki pages and other documents that 
 * Warren Thomas (wlt@ualberta.ca)
 * Daniel Cones (dcones@ualberta.ca)
 * Jerwyn Alqueza (alqueza@ualberta.ca)
+* Thomas Lorincz (tlorincz@ualberta.ca)
 * TA - Shaiful Chowdhury (shaiful@ualberta.ca)
 
 Please also see our [Contributors Page](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md).
