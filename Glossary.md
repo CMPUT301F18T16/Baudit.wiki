@@ -41,14 +41,17 @@ Definitions within that have a direct technical nature and are independent of th
 #### Elasticsearch 
 A open-source, RESTful, distributed search and analytics engine built on Apache Lucene
 
-#### Sqlite
-A software library that provides a relational database management system
-
+#### JUnit
+A unit testing framework for Java programming language.
+ 
 #### Model View Controller Model
 A type of design pattern that separate application's concerns
 *  Model - represents an object with data and associated views. It can call views to update.
 *  View - represents the visualization of the data that model contains.
 *  Controller -  acts on both model and view. It controls the data flow into model object and updates the view whenever data changes.
+
+#### Sqlite
+A software library that provides a relational database management system
 
 ## Medical Terminology
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
