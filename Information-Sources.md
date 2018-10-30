@@ -22,6 +22,9 @@ Links to informational references on notable skin issues that can be tracked wit
 References used to populate the [Baudit Glossary] are listed below:
 * [dictionary.com](https://www.dictionary.com/)
 * [MedicalNewsToday](https://www.medicalnewstoday.com/articles/249141.php)
+* [tutorialspoint](https://www.tutorialspoint.com/design_pattern/mvc_pattern.htm)
+* [aws.amazon.com](https://aws.amazon.com/elasticsearch-service/what-is-elasticsearch/)
+* [sqlitetutorial.net](http://www.sqlitetutorial.net/what-is-sqlite/)
 
 # Related / Competitive Products
 Links to related and competitive products to Baudit are listed below:
