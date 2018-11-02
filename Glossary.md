@@ -44,11 +44,11 @@ A open-source, RESTful, distributed search and analytics engine built on Apache 
 #### JUnit
 A unit testing framework for Java programming language.
  
-#### Model View Controller Model
-A type of design pattern that separate application's concerns
-*  Model - represents an object with data and associated views. It can call views to update.
-*  View - represents the visualization of the data that model contains.
-*  Controller -  acts on both model and view. It controls the data flow into model object and updates the view whenever data changes.
+#### Model-View-Presenter (MVP)
+An Android architectural pattern that derives from MVC
+*  Model - Handles the data and business logic of the app. Doesn't know anything about Views. Signals Presenters when it has updated data.
+*  View - A drawing of the Model data. Does not know anything about the Model. Let's the Presenter know when the View has been interacted with. The Presenter tells the View when to update and with what data.
+*  Presenter - A mediator between the Model and the View. Ensures that the two can influence each other without knowing anything about each other.
 
 #### Sqlite
 A software library that provides a relational database management system
