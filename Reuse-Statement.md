@@ -1,4 +1,7 @@
-**THIS DOCUMENT IS A WORK IN PROGRESS**
-- [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin)
-- [SRS-Template](https://github.com/jam01/SRS-Template) by [jam01](https://github.com/jam01)
-- [Contributing-Template](https://gist.github.com/PurpleBooth/b24679402957c63ec426) by [PurpleBooth](https://github.com/PurpleBooth)
+- javadoc generation [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin)
+- base contributing template [Contributing-Template](https://gist.github.com/PurpleBooth/b24679402957c63ec426) by [PurpleBooth](https://github.com/PurpleBooth)
+- jest (elasticsearch) integration [jest-droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
+- java test mock library [mockito](https://github.com/mockito/mockito)
+- android ui testing [Robotium](https://github.com/RobotiumTech/robotium)
+- code cov test reports [jacoco-android-gradle-plugin](https://github.com/arturdm/jacoco-android-gradle-plugin)
+- email validation [apache-commons-validator](http://commons.apache.org/proper/commons-validator/)
