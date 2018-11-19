@@ -24,7 +24,7 @@ Supporting libraries for Android (material design, recyclerview, maps integratio
 
 **Homepage:** [Android Support Libraries](https://developer.android.com/topic/libraries/support-library/)
 
-**Homepage:** [Espresso] (https://developer.android.com/training/testing/espresso/)
+**Homepage:** [Espresso](https://developer.android.com/training/testing/espresso/)
 
 **License:**
 - [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)
