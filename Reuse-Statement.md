@@ -96,3 +96,11 @@ Java testing library.
 
 **License:**
 - [EPL](https://junit.org/junit4/license.html)
+
+# ElasticSearch
+Remote storage and searching of Baudit data.
+
+**Homepage:** [ElasticSearch](https://www.elastic.co/products/elasticsearch)
+
+**License:**
+- [Apache 2.0](https://github.com/elastic/elasticsearch/blob/master/LICENSE.txt) (additional licensing included where stated)
