@@ -1,5 +1,7 @@
 Below is the list of supporting and integrated software used to construct and compose Baudit:
 
+All supporting and integrated software components listed below are assumed to be licensed under valid open source commons licenses.
+
 # Android Studio & SDK
 General Android development tooling.
 
