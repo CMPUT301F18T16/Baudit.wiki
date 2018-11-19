@@ -1,3 +1,5 @@
+- [android](https://developer.android.com/about/) [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) [GNU GPL v2](https://www.gnu.org/licenses/gpl-3.0.html)
+- [android support libraries](https://developer.android.com/topic/libraries/support-library/) [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 - javadoc generation [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin) [Apache 2.0](https://github.com/vanniktech/gradle-android-javadoc-plugin/blob/master/LICENSE)
 - base contributing template [Contributing-Template](https://gist.github.com/PurpleBooth/b24679402957c63ec426) by [PurpleBooth](https://github.com/PurpleBooth)
 - jest (elasticsearch) integration [jest-droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)[Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)
