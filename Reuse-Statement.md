@@ -18,9 +18,11 @@ Core application framework.
 - [GNU GPL v2](https://www.gnu.org/licenses/gpl-3.0.html) (for the Linux kernel modifications)
 
 # Android Support Libraries
-Supporting libraries for Android (material design, recyclerview, maps intergration, testing libraries)
+Supporting libraries for Android (material design, recyclerview, maps integration, testing libraries)
 
 **Homepage:** [Android Support Libraries](https://developer.android.com/topic/libraries/support-library/)
+
+**Homepage:** [Espresso] (https://developer.android.com/training/testing/espresso/)
 
 **License:**
 - [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)
@@ -30,8 +32,15 @@ Generating JavaDocs with Android Gradle commands.
 
 **Homepage:** [Gradle Android Javadoc Plugin](https://github.com/vanniktech/gradle-android-javadoc-plugin) 
 
+# GSON
+Java library used to convert Java Objects into their JSON representation
+
+**Homepage:** [Gson] (https://sites.google.com/site/gson/gson-user-guide)
+
+**Homepage:** [GSON README] (https://github.com/google/gson/blob/master/README.md)
+
 **License:**
-- [Apache 2.0](https://github.com/vanniktech/gradle-android-javadoc-plugin/blob/master/LICENSE)
+- [Apache 2.0](https://github.com/google/gson/blob/master/LICENSE)
 
 # Contributing Template
 Template used for [CONTRIBUTING.md](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md).
