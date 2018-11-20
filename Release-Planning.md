@@ -31,6 +31,8 @@ Project Part 1 encompasses initial project collaboration.
 Also see the [Project Part 1 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/7).
 
 # Project Part 2 Requirements
+**COMPLETED**
+
 Project Part 2 has a deadline of **2018-10-22**.
 
 Project Part 2 encompasses requirements specification, project planning, and initial documentation. 
@@ -38,6 +40,8 @@ Project Part 2 encompasses requirements specification, project planning, and ini
 Also see the [Project Part 2 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/3).
 
 # Project Part 3 Requirements
+**COMPLETED**
+
 Project Part 3 has a deadline of **2018-11-02**.
 
 Project Part 3 encompasses technical specification design and drafting. 
@@ -45,6 +49,8 @@ Project Part 3 encompasses technical specification design and drafting.
 Also see the [Project Part 3 Progress Board](https://github.com/CMPUT301F18T16/Baudit/projects/4).
 
 # Project Part 4 Requirements
+**COMPLETED**
+
 Project Part 4 has a deadline of **2018-11-20**.
 
 Project Part 4 encompasses initial technical and requirements implementation. 
