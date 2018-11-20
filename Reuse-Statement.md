@@ -115,3 +115,11 @@ Remote storage and searching of Baudit data.
 
 **License:**
 - [Apache 2.0](https://github.com/elastic/elasticsearch/blob/master/LICENSE.txt) (additional licensing included where stated)
+
+# JetBrains Java Annotations
+A set of annotations used for code inspection support and code documentation.
+
+**Homepage:**  [JetBrains Annotations](https://www.jetbrains.com/help/idea/annotating-source-code.html)
+
+**License:**
+- [Apache 2.0](https://github.com/JetBrains/java-annotations/blob/master/LICENSE.txt)
