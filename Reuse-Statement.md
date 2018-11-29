@@ -123,3 +123,8 @@ A set of annotations used for code inspection support and code documentation.
 
 **License:**
 - [Apache 2.0](https://github.com/JetBrains/java-annotations/blob/master/LICENSE.txt)
+
+**Homepade:** [Adding a Map with a Marker] (https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
+
+**License:**
+ - [Creative Commons Attributution 3.0 Unported] (https://creativecommons.org/licenses/by/3.0/legalcode)
