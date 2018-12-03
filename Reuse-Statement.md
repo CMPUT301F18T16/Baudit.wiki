@@ -132,3 +132,7 @@ Using Google maps modules within a Java application
 
 **License:**
  - [Creative Commons Attributution 3.0 Unported] (https://creativecommons.org/licenses/by/3.0/legalcode)
+
+# Google-Maps-Google-Places Tutorial
+**Author**
+ - [Mitch Tabian](https://github.com/mitchtabian/Google-Maps-Google-Places)
