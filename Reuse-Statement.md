@@ -135,6 +135,6 @@ Using Google maps modules within a Java application
 
 # Google-Maps-Google-Places Tutorial
 **Author**
- - [Mitch Tabian]
+ Mitch Tabian
 **Homepage**
 - [Android Google Maps API & Google Places API Course](https://github.com/mitchtabian/Google-Maps-Google-Places)
