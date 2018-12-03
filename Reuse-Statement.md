@@ -128,11 +128,13 @@ A set of annotations used for code inspection support and code documentation.
 # Google Maps
 Using Google maps modules within a Java application
 
-**Homepade:** [Adding a Map with a Marker] (https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
+**Homepage:** [Adding a Map with a Marker] (https://developers.google.com/maps/documentation/android-sdk/map-with-marker#add_a_map)
 
 **License:**
  - [Creative Commons Attributution 3.0 Unported] (https://creativecommons.org/licenses/by/3.0/legalcode)
 
 # Google-Maps-Google-Places Tutorial
 **Author**
- - [Mitch Tabian](https://github.com/mitchtabian/Google-Maps-Google-Places)
+ - [Mitch Tabian]
+**Homepage**
+- [Android Google Maps API & Google Places API Course](https://github.com/mitchtabian/Google-Maps-Google-Places)
