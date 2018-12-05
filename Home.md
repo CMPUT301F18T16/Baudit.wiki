@@ -24,6 +24,9 @@ Please also see our [Contributors Page](https://github.com/CMPUT301F18T16/Baudit
 * [Interface Mockup](https://github.com/CMPUT301F18T16/Baudit/wiki/Interface-Mockup)
 * [StoryBoard](https://github.com/CMPUT301F18T16/Baudit/wiki/Storyboard)
 
+# Promotional Video
+* [Baudit Android Application] (https://youtu.be/0YXPFIJxR98)
+
 ## Non-Wiki Pages
 * [README](https://github.com/CMPUT301F18T16/Baudit/blob/master/README.md)
 * [Baudit JavaDoc](https://cmput301f18t16.github.io/Baudit/)
@@ -31,5 +34,3 @@ Please also see our [Contributors Page](https://github.com/CMPUT301F18T16/Baudit
 * [Contributing Guidelines](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md)
 * [Contributors](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md)
 
-# Promotional Video
-* [Baudit Android Application] (https://youtu.be/0YXPFIJxR98)
