@@ -53,6 +53,9 @@ An Android architectural pattern that derives from MVC
 #### Sqlite
 A software library that provides a relational database management system
 
+#### Singleton Pattern
+Design pattern that restricts only one instantiation of a class to a single object
+
 ## Medical Terminology
 Definitions within that have a direct medical nature and are independent of the Baudit application and it's specification are listed below:
 
