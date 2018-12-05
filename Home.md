@@ -30,3 +30,6 @@ Please also see our [Contributors Page](https://github.com/CMPUT301F18T16/Baudit
 * [Code of Conduct](https://github.com/CMPUT301F18T16/Baudit/blob/master/CODE_OF_CONDUCT.md)
 * [Contributing Guidelines](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTING.md)
 * [Contributors](https://github.com/CMPUT301F18T16/Baudit/blob/master/CONTRIBUTORS.md)
+
+# Promotional Video
+* [Baudit Android Application] (https://youtu.be/0YXPFIJxR98)
